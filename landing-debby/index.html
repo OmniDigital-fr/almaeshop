@@ -105,7 +105,30 @@ p{margin:0}
 .svc img{width:min(100%,170px);aspect-ratio:1;border-radius:50%;object-fit:cover;transition:transform .3s}
 .svc a:hover img{transform:scale(1.04)}
 .svc span{font-size:16px;letter-spacing:.04em}
-.svc b{display:inline-block;background:var(--nuit);color:#fff;font:400 14px/1 Jost,sans-serif;padding:9px 16px;border-radius:99px;white-space:nowrap}
+.svc small{font-size:15px;color:var(--gris);max-width:22ch;line-height:1.45}
+.svc em{font-style:normal;font-size:14px;font-weight:500;letter-spacing:.06em;color:var(--rosef);border-bottom:1px solid currentColor;padding-bottom:2px}
+.tease{display:flex;flex-direction:column;justify-content:flex-end;gap:14px;aspect-ratio:4/5;padding:26px;background:var(--noir) center/cover;color:#fff;text-decoration:none;position:relative;overflow:hidden}
+.tease::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,31,32,.45),rgba(31,31,32,.95))}
+.tease>*{position:relative}
+.tease svg{width:30px;height:30px;color:var(--rose)}
+.tease b{font:400 24px/1.2 "Bodoni Moda",serif}
+.tease span{font-size:15px;color:#dedbd9}
+.tease em{font-style:normal;font-weight:500;font-size:14px;letter-spacing:.06em;color:var(--rose)}
+.follow{background:var(--rose)}
+.follow .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.fcard{display:flex;flex-direction:column;background:#fff;color:var(--ink);text-decoration:none;transition:transform .25s}
+.fcard:hover{transform:translateY(-4px)}
+.fcard .ph{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:#fff}
+.fcard .ph img{width:100%;aspect-ratio:16/27;object-fit:cover}
+.fcard .ph.one{grid-template-columns:minmax(0,1fr)}
+.fcard .ph.one img{aspect-ratio:16/9;object-position:50% 30%}
+.fcard div.tx{padding:22px 22px 26px;display:grid;gap:8px;flex:1}
+.fcard h3{display:flex;align-items:center;gap:10px;font:400 21px/1.2 Cinzel,serif}
+.fcard h3 svg{width:22px;height:22px;flex:none}
+.fcard p{color:var(--gris);font-size:16px}
+.fcard em{margin-top:auto;padding-top:8px;font-style:normal;font-weight:500;font-size:14px;letter-spacing:.06em;color:var(--rosef)}
+.about .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+
 .center{text-align:center}
 .center .lead{margin-inline:auto}
 .after{margin-top:40px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
@@ -198,6 +221,7 @@ footer p{color:#4a3d3a}
 .hero .socials{padding-bottom:36px}
 .faq-side{position:static}
 .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
+.follow .grid{grid-template-columns:minmax(0,1fr)}
 .dock{display:grid}
 }
 @media (max-width:600px){
@@ -225,6 +249,7 @@ body{font-size:16px}
       <a href="#realisations">Réalisations</a>
       <a href="#prestations">Prestations</a>
       <a href="#avis">Avis</a>
+      <a href="#suivre">Nous suivre</a>
       <a href="#questions">Questions</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -237,19 +262,18 @@ body{font-size:16px}
   <div class="wrap">
     <div class="hero-txt">
       <h1><span>Des mains élégantes.</span> <span>Des ongles impeccables.</span> <span>Une beauté qui dure.</span></h1>
-      <p class="sub">Manucure, pose gel et acrylique, pédicure, cils, soins du visage et massages à La Queue-en-Brie. Un cadre chaleureux, un savoir-faire reconnu et des soins réalisés avec précision.</p>
+      <p class="sub">L’institut de La Queue-en-Brie où chaque pose est pensée pour vous. Découvrez nos dernières créations, entrez dans les coulisses et laissez-vous conseiller.</p>
       <a class="note" href="#avis"><span class="stars" aria-hidden="true">★★★★★</span><span><b>4,8/5</b> · 100 avis vérifiés Planity</span></a>
       <div class="ctas">
         <a class="btn btn-rose" data-planity href="https://www.planity.com/institut-academie-debby-94510-la-queue-en-brie" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Réserver en ligne 24h/24</a>
-        <a class="btn btn-ligne" href="tel:+33613056669">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>06 13 05 66 69</a>
+        <a class="btn btn-ligne" href="https://www.instagram.com/institut_academie_debby/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>Voir nos créations</a>
       </div>
       <p class="open" id="open"><i></i><span>Lun–ven 9h30–20h · sam 8h30–20h</span></p>
       <div class="socials">
-        <a href="https://www.instagram.com/institut_academie_debby/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>Instagram</a>
-        <a href="https://www.facebook.com/debby.nails.3532" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.5-1 1-1h2.4V2.2L14.6 2C11.3 2 10.6 4.4 10.6 6v2.5H8v3.7h2.6V22H14v-9.8h2.9l.4-3.7z"/></svg>Facebook</a>
-        <a href="https://www.institut-debby.com/?utm_source=landing&amp;utm_medium=social" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>Site web</a>
+        <a href="https://www.facebook.com/debby.nails.3532" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.5-1 1-1h2.4V2.2L14.6 2C11.3 2 10.6 4.4 10.6 6v2.5H8v3.7h2.6V22H14v-9.8h2.9l.4-3.7z"/></svg>Rejoindre la communauté</a>
+        <a href="https://www.institut-debby.com/?utm_source=landing&amp;utm_medium=social" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>Découvrir l’institut</a>
+        <a href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v11H8l-4 4z"/></svg>Demander conseil</a>
       </div>
     </div>
     <figure class="hero-img" style="margin:0">
@@ -275,22 +299,22 @@ body{font-size:16px}
   <div class="wrap">
     <div class="head">
       <div>
-        <h2 id="t-real">Nos réalisations</h2>
-        <p class="lead">Des ongles posés à l'institut, du naturel nude aux couleurs vives. Retrouvez les nouveautés chaque semaine sur Instagram.</p>
+        <h2 id="t-real">Un avant-goût de nos créations</h2>
+        <p class="lead">Du nude le plus naturel aux couleurs les plus audacieuses : voici quelques poses réalisées à l’institut. La suite, les nouveautés et les coulisses vous attendent sur Instagram.</p>
       </div>
       <div class="arrows"><button type="button" data-dir="-1" data-for="g-real" aria-label="Photos précédentes">←</button><button type="button" data-dir="1" data-for="g-real" aria-label="Photos suivantes">→</button></div>
     </div>
     <div class="strip" id="g-real" tabindex="0" aria-label="Galerie de réalisations"></div>
-    <div class="after"><a class="btn btn-noir" href="https://www.instagram.com/institut_academie_debby/" target="_blank" rel="noopener">Voir plus sur Instagram</a></div>
+    <div class="after"><a class="btn btn-noir" href="https://www.instagram.com/institut_academie_debby/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>Voir toutes nos créations</a></div>
   </div>
 </section>
 
 <section class="band center" id="prestations" aria-labelledby="t-presta" style="padding-top:0">
   <div class="wrap">
-    <h2 id="t-presta">Nos prestations</h2>
-    <p class="lead">Tarifs « à partir de ». Le prix exact et la durée de chaque soin s'affichent sur Planity avant de valider : aucune surprise.</p>
+    <h2 id="t-presta">Tout un univers de soins</h2>
+    <p class="lead">Des mains aux pieds, du regard au sourire : chaque soin est adapté à vous. Explorez nos univers sur le site, ou dites-nous ce dont vous rêvez.</p>
     <div class="svc" id="svc"></div>
-    <div class="after"><a class="btn btn-noir" data-planity href="https://www.planity.com/institut-academie-debby-94510-la-queue-en-brie" target="_blank" rel="noopener">Voir tous les tarifs et réserver</a></div>
+    <div class="after"><a class="btn btn-noir" href="https://www.institut-debby.com/?utm_source=landing&amp;utm_medium=social" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>Découvrir l’institut</a><a class="btn" style="border-color:var(--noir)" href="#contact">Demander conseil</a></div>
   </div>
 </section>
 
@@ -310,6 +334,7 @@ body{font-size:16px}
         <div><strong>Confort</strong>Fauteuil confortable et table de soins dédiée aux massages et épilations.</div>
         <div><strong>Académie</strong>Formations en prothésie ongulaire et en soin du visage.</div>
       </div>
+      <div class="links"><a class="btn btn-rose" href="https://www.institut-debby.com/sobre?utm_source=landing&amp;utm_medium=social" target="_blank" rel="noopener">Notre histoire</a><a class="btn btn-ligne" href="https://www.institut-debby.com/services-4?utm_source=landing&amp;utm_medium=social" target="_blank" rel="noopener">Les formations de l’Académie</a></div>
     </div>
   </div>
   <figure class="wrap team" style="margin-inline:auto">
@@ -329,6 +354,27 @@ body{font-size:16px}
     </div>
     <div class="strip" id="g-avis" tabindex="0" aria-label="Avis clientes"></div>
     <div class="after"><a class="btn btn-noir" href="https://www.planity.com/institut-academie-debby-94510-la-queue-en-brie#avis" target="_blank" rel="noopener">Lire les 100 avis sur Planity</a></div>
+  </div>
+</section>
+
+<section class="follow band" id="suivre" aria-labelledby="t-follow">
+  <div class="wrap">
+    <h2 id="t-follow">Entrez dans les coulisses</h2>
+    <p class="lead" style="color:#4a3d3a">Nouvelles créations, petits secrets de pose, l’équipe au travail : suivez la vie de l’institut là où vous préférez.</p>
+    <div class="grid">
+      <a class="fcard" href="https://www.instagram.com/institut_academie_debby/" target="_blank" rel="noopener">
+        <div class="ph"><img src="images/realisation-06.webp" alt="" loading="lazy"><img src="images/realisation-08.webp" alt="" loading="lazy"><img src="images/realisation-11.webp" alt="" loading="lazy"></div>
+        <div class="tx"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>Instagram</h3><p>Les poses de la semaine, les avant/après et les tendances du moment.</p><em>@institut_academie_debby →</em></div>
+      </a>
+      <a class="fcard" href="https://www.facebook.com/debby.nails.3532" target="_blank" rel="noopener">
+        <div class="ph one"><img src="images/equipe.webp" alt="" loading="lazy"></div>
+        <div class="tx"><h3><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.5-1 1-1h2.4V2.2L14.6 2C11.3 2 10.6 4.4 10.6 6v2.5H8v3.7h2.6V22H14v-9.8h2.9l.4-3.7z"/></svg>Facebook</h3><p>Une communauté de plus de 1 300 abonnés, les actualités de l’institut et de l’Académie.</p><em>Rejoindre la page →</em></div>
+      </a>
+      <a class="fcard" href="https://www.institut-debby.com/?utm_source=landing&amp;utm_medium=social" target="_blank" rel="noopener">
+        <div class="ph one"><img src="images/debby-mains.webp" alt="" loading="lazy"></div>
+        <div class="tx"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>Le site</h3><p>Toutes nos prestations, l’histoire de Debby et les formations de l’Académie.</p><em>Visiter le site →</em></div>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -357,7 +403,7 @@ body{font-size:16px}
 
     <form id="form" action="contact.php" method="post" novalidate>
       <h3>Laissez-nous vos coordonnées</h3>
-      <p class="lead">Une question, un conseil, une demande de devis pour une formation ? Nous vous rappelons au moment qui vous arrange.</p>
+      <p class="lead">Vous hésitez entre deux styles, vous avez vu une pose sur Instagram, ou vous voulez un devis pour une formation ? Décrivez-nous votre envie : nous vous rappelons au moment qui vous arrange.</p>
       <div class="row">
         <label for="f-prenom"><span>Prénom <i>*</i></span><input id="f-prenom" name="prenom" autocomplete="given-name" required></label>
         <label for="f-tel"><span>Téléphone <i>*</i></span><input id="f-tel" name="telephone" type="tel" autocomplete="tel" inputmode="tel" required></label>
@@ -388,7 +434,7 @@ body{font-size:16px}
           <label><input type="radio" name="rappel" value="Soir"><span>Soir</span></label>
         </div>
       </div>
-      <label for="f-msg">Message<textarea id="f-msg" name="message" placeholder="Ex. : je voudrais une pose gel naturelle, mes ongles sont fragiles…"></textarea></label>
+      <label for="f-msg">Message<textarea id="f-msg" name="message" placeholder="Ex. : j’ai adoré la french rosée de votre Instagram, mes ongles sont fragiles…"></textarea></label>
       <label class="hp" aria-hidden="true">Ne pas remplir<input name="site" tabindex="-1" autocomplete="off"></label>
       <label class="consent" for="f-ok"><input id="f-ok" name="consentement" type="checkbox" value="oui" required><span>J'accepte d'être recontactée par l'Institut Debby au sujet de ma demande. Mes données restent confidentielles et ne sont jamais transmises à des tiers.</span></label>
       <div class="msg" id="msg" role="status" aria-live="polite"></div>
@@ -436,11 +482,13 @@ document.getElementById('bars').innerHTML = ratings.map(([k, v]) =>
 
 const alts = ['Pose nude rosé aux reflets nacrés', 'Ongles naturels effet baby boomer', 'Pose nude sur ongles courts', 'French manucure blanche', 'Pose nude avec nail art doré', 'French manucure classique', 'Pose naturelle rosée', 'Ongles longs en amande aux couleurs fluo', 'Ongles longs orange avec bagues', 'Pose rose vif avec motif marbré', 'Pose rouge avec décor doré', 'Pose bicolore rouge et nude'];
 document.getElementById('g-real').innerHTML = alts.map((a, i) =>
-  `<img src="images/realisation-${String(i + 1).padStart(2, '0')}.webp" width="560" height="700" alt="${esc(a)}" loading="lazy">`).join('');
+  `<img src="images/realisation-${String(i + 1).padStart(2, '0')}.webp" width="560" height="700" alt="${esc(a)}" loading="lazy">`).join('')
+  + `<a class="tease" href="https://www.instagram.com/institut_academie_debby/" target="_blank" rel="noopener" style="background-image:url(images/realisation-08.webp)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg><b>La suite est sur Instagram</b><span>Nouvelles poses, avant/après et coulisses de l’institut.</span><em>Voir le profil →</em></a>`;
 
-const svc = [['manucure', 'Manucure', 35], ['pedicure', 'Pédicure', 25], ['cils', 'Extension cils', 45], ['visage', 'Soins du visage', 64], ['massage', 'Massages', 50], ['epilation', 'Épilations', 8], ['laser', 'Épilation laser', 48], ['dents', 'Blanchiment dentaire', 60]];
-document.getElementById('svc').innerHTML = svc.map(([f, n, p]) =>
-  `<a data-planity href="${PLANITY}" target="_blank" rel="noopener"><img src="images/presta-${f}.webp" width="440" height="440" alt="" loading="lazy"><span>${n}</span><b>dès ${p} €</b></a>`).join('');
+const svc = [['manucure', 'Mains', 'Gel, acrylique, capsule américaine, nail art'], ['pedicure', 'Pieds', 'Semi-permanent, soin à la paraffine'], ['cils', 'Regard', 'Cil à cil, brésilien, volume russe'], ['visage', 'Visage', 'Soins bio : éclat, hydratation, anti-âge'], ['massage', 'Massages', 'Détente et drainage lymphatique'], ['epilation', 'Épilations', 'À la cire, femme et homme'], ['laser', 'Épilation laser', 'Des forfaits par zone'], ['dents', 'Sourire', 'Blanchiment dentaire']];
+const SITE = 'https://www.institut-debby.com/?utm_source=landing&utm_medium=social';
+document.getElementById('svc').innerHTML = svc.map(([f, n, d]) =>
+  `<a href="${SITE}" target="_blank" rel="noopener"><img src="images/presta-${f}.webp" width="440" height="440" alt="" loading="lazy"><span>${n}</span><small>${d}</small><em>Découvrir</em></a>`).join('');
 
 const avis = [
   ['Excellent accueil, petit salon très propre. Debby est passionnée par son travail et cela se ressent. On sort toujours pleinement satisfaite, avec des ongles incroyables et résistants.', 'Cliente Planity'],
@@ -458,8 +506,8 @@ document.getElementById('g-avis').innerHTML = avis.map(([t, w]) =>
 
 const faqs = [
   ['C’est ma première fois, je ne sais pas quoi choisir.', 'C’est très courant. Debby et l’équipe vous conseillent sur la technique (gel, acrylique, semi-permanent, capsule américaine), la forme et la couleur selon vos ongles et votre quotidien. Laissez-nous vos coordonnées via le <a href="#contact">formulaire</a> et nous vous rappelons pour vous orienter.'],
-  ['Mes ongles sont abîmés ou cassants. Est-ce possible ?', 'Oui. L’institut propose une reconstruction des ongles naturels, précédée d’un diagnostic des ongles (30 min, 15 €) pour définir le soin adapté.'],
-  ['Combien ça coûte ?', 'Manucure dès 35 €, pédicure dès 25 €, extensions de cils dès 45 €, soins du visage dès 64 €. Sur Planity, le prix et la durée de chaque prestation s’affichent avant de réserver. Le paiement se fait sur place.'],
+  ['Mes ongles sont abîmés ou cassants. Est-ce possible ?', 'Oui. L’institut propose une reconstruction des ongles naturels, précédée d’un diagnostic des ongles pour définir le soin adapté.'],
+  ['Comment connaître le prix de ma prestation ?', 'Chaque prestation est adaptée à vos ongles et à vos envies. Le prix et la durée s’affichent sur Planity avant de valider, sans engagement, et le paiement se fait sur place. Pour un conseil personnalisé, laissez-nous vos coordonnées via le <a href="#contact">formulaire</a>.'],
   ['Est-ce que c’est hygiénique ?', 'Les outils sont désinfectés et nettoyés après chaque cliente. L’hygiène est d’ailleurs le critère le mieux noté par nos clientes : 4,9/5 sur Planity.'],
   ['Combien de temps tient une pose ?', 'Une pose en gel, en acrylique ou en semi-permanent tient plusieurs semaines, selon la pousse de vos ongles et votre quotidien. Nous vous indiquons quand revenir pour le remplissage.'],
   ['Comment réserver ?', 'En ligne sur <a data-planity href="' + PLANITY + '" target="_blank" rel="noopener">Planity</a>, 24h/24, avec confirmation immédiate. Ou par téléphone au 06 13 05 66 69.'],

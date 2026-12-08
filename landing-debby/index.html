@@ -2,12 +2,12 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Institut & Académie Debby</title>
-<meta name="claude:search" content="Landing page premium d'un institut de beauté et académie de prothésie ongulaire, pensée pour le trafic des réseaux sociaux. On y réserve sur Planity, on appelle, on suit Instagram et Facebook, on lit les avis, on trouve les réponses aux questions fréquentes et on laisse ses coordonnées dans un formulaire. Style élégant noir, ardoise et rose poudré, titres en capitales romaines, comme une page « lien en bio ».">
-<meta name="description" content="Institut & Académie Debby à La Queue-en-Brie : manucure, pose gel et acrylique, pédicure, cils, soins du visage, massages. Noté 4,8/5 sur 100 avis Planity. Réservez en ligne 24h/24.">
+<meta name="claude:search" content="Page « lien en bio » d'un institut de beauté et académie de prothésie ongulaire. Une seule colonne avec un portrait en tête, puis des cartes qui mènent à la réservation en ligne, Instagram, Facebook, le site, les formations et un petit formulaire de rappel. Style noir, ardoise et rose poudré, titres en capitales romaines, à la manière d'un linktree premium.">
+<meta name="description" content="Institut & Académie Debby à La Queue-en-Brie : réservez en ligne, découvrez nos créations sur Instagram, rejoignez-nous sur Facebook ou contactez-nous.">
 <meta property="og:title" content="Institut & Académie Debby · La Queue-en-Brie">
-<meta property="og:description" content="Des mains élégantes. Des ongles impeccables. Une beauté qui dure. 4,8/5 sur 100 avis Planity.">
+<meta property="og:description" content="Réservez, découvrez nos créations et contactez l'institut.">
 <meta property="og:image" content="https://starry-plum-panther-03.hostingersite.com/images/og-image.jpg">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
@@ -15,568 +15,230 @@
 <link rel="icon" href="https://static.wixstatic.com/media/62ee75_e935701d641f44e89aebd3cc336962c3%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/62ee75_e935701d641f44e89aebd3cc336962c3%7Emv2.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Cinzel:wght@400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Cinzel:wght@400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="images/debby-hero.webp">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BeautySalon","name":"Institut & Académie Debby","image":"images/og-image.jpg","telephone":"+33613056669","email":"sosdebbynails@gmail.com","url":"https://www.institut-debby.com","address":{"@type":"PostalAddress","streetAddress":"58 Rue Jean Jaurès","postalCode":"94510","addressLocality":"La Queue-en-Brie","addressCountry":"FR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:30","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:30","closes":"20:00"}],"sameAs":["https://www.instagram.com/institut_academie_debby/","https://www.facebook.com/debby.nails.3532"]}
-</script>
 <style>
-/* VOICE occasion, hushed and elegant: a beauty house that wants trust before the first booking
-   IDEA the institute's own printed salon card: black and powder-pink stationery, Roman capitals, a price list and a guest book
-   PICTURE Debby's own hero portrait on the institute's black, then the real nails from her table in a swipeable strip
-   COLOUR black #1f1f20 and slate #31353d fields, powder pink #fcbcb2 and blush #ffe9e6, ink-blue #171557 for prices
-   TYPE Bodoni Moda for the promise, Cinzel for headings (as on the site), Jost for text (close to the site's Futura)
-   LAYOUT laptop: portrait right, promise and actions left; phone: promise, portrait, actions, then a sticky booking bar */
-:root{color-scheme:light;--noir:#1f1f20;--ardoise:#31353d;--rose:#fcbcb2;--blush:#ffe9e6;--rosef:#8f564e;--nuit:#171557;--ink:#25262b;--gris:#5d5d61;--ligne:#e6dcda;--blanc:#fff}
+/* VOICE hushed and elegant: a link-in-bio card for a beauty institute, nothing more
+   IDEA the institute's salon card: black stationery, powder-pink accents, Roman capitals
+   PICTURE Debby's own portrait on the institute's black, fading into the page, then one card per destination with a real photo
+   COLOUR black #1f1f20 ground, slate #31353d cards, powder pink #fcbcb2 buttons and labels
+   TYPE Cinzel for names and titles, Bodoni Moda for the tagline, Jost for text (as on institut-debby.com)
+   LAYOUT one centred column of 440px on every screen, cards with photo left and text right */
+:root{color-scheme:dark;--noir:#1f1f20;--ardoise:#31353d;--ardoise2:#2a2d33;--rose:#fcbcb2;--blush:#ffe9e6;--texte:#e8e4e2;--doux:#aaa5a3}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--blanc);color:var(--ink);font:300 17px/1.6 Jost,"Futura","Century Gothic",system-ui,sans-serif;overflow-x:clip}
-img{max-width:100%;height:auto;display:block}
-a{color:inherit}
-h1,h2,h3{font-weight:400;margin:0;text-wrap:balance}
-h2{font:400 clamp(26px,3.4vw,38px)/1.15 Cinzel,"Times New Roman",serif;letter-spacing:.04em}
-h3{font:500 17px/1.3 Jost,sans-serif}
-p{margin:0}
-.wrap{max-width:1180px;margin:0 auto}
-.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
-.lead{color:var(--gris);max-width:62ch;margin-top:12px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border:1px solid transparent;font:500 15px/1 Jost,sans-serif;letter-spacing:.06em;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,border-color .2s;white-space:nowrap}
-.btn svg{width:18px;height:18px;flex:none}
-.btn-rose{background:var(--rose);color:var(--noir)}
-.btn-rose:hover{background:#fff}
-.btn-ligne{border-color:rgba(255,255,255,.5);color:#fff;background:transparent}
-.btn-ligne:hover{border-color:var(--rose);color:var(--rose)}
-.btn-noir{background:var(--noir);color:#fff}
-.btn-noir:hover{background:var(--ardoise)}
-:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
-/* header */
-.top{position:sticky;top:0;z-index:20;background:rgba(31,31,32,.94);backdrop-filter:blur(8px);color:#fff}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px)}
-.logo{font:400 18px/1.1 Cinzel,serif;letter-spacing:.12em;text-decoration:none}
-.logo small{display:block;font:300 11px/1.4 Jost,sans-serif;letter-spacing:.2em;color:var(--rose)}
-.top nav{display:flex;gap:22px;font-size:15px}
-.top nav a{text-decoration:none;opacity:.85}
-.top nav a:hover{opacity:1;color:var(--rose)}
-.top .btn{min-height:42px;padding:0 18px}
+html,body{margin:0;background:var(--noir);color:var(--texte)}
+body{font:300 16px/1.5 Jost,"Futura","Century Gothic",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.page{max-width:440px;margin:0 auto;padding:0 14px max(32px,env(safe-area-inset-bottom))}
 /* hero */
-.hero{background:var(--noir);color:#fff;position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:end;gap:24px;padding:0 max(5vw,16px)}
-.hero-txt{padding:clamp(40px,7vw,96px) 0}
-.hero h1{font:400 clamp(34px,4vw,54px)/1.12 "Bodoni Moda",Didot,serif}
-.hero h1 span{display:block}
-@media (min-width:601px){.hero h1 span{white-space:nowrap}}
-.hero p.sub{margin-top:20px;color:#d9d6d4;max-width:46ch}
-.note{display:inline-flex;align-items:center;gap:10px;margin-top:26px;padding:10px 16px;border:1px solid rgba(252,188,178,.35);font-size:15px;color:#fff;text-decoration:none}
-.note b{font-weight:500;color:var(--rose)}
-.stars{color:var(--rose);letter-spacing:2px}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.socials{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font-size:15px}
-.socials a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:#d9d6d4;min-height:44px}
-.socials a:hover{color:var(--rose)}
-.socials svg{width:20px;height:20px}
-.hero-img{align-self:end;justify-self:end;width:min(100%,520px)}
-.hero-img img{width:100%;height:auto}
-.open{display:flex;align-items:center;gap:8px;margin-top:18px;font-size:14px;color:#bdb8b6}
-.open i{width:8px;height:8px;border-radius:50%;background:#7cc49a;flex:none}
-.open.ferme i{background:#d98b80}
-/* trust strip */
-.trust{background:var(--blush)}
-.trust .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px);align-items:center}
-.score{display:flex;align-items:baseline;gap:14px;margin-top:22px}
-.score b{font:400 clamp(64px,8vw,96px)/1 "Bodoni Moda",serif;color:var(--noir)}
-.score span{color:var(--gris)}
-.bars{display:grid;gap:14px}
-.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3em;align-items:center;gap:14px;font-size:16px}
-.bar div{height:6px;background:#f3cfc8}
-.bar div i{display:block;height:100%;background:var(--noir)}
-.bar em{font-style:normal;font-weight:500;text-align:right;font-variant-numeric:tabular-nums}
-.src{font-size:14px;color:var(--gris);margin-top:14px}
-/* gallery */
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 32px;margin-bottom:32px}
-.arrows{display:flex;gap:8px}
-.arrows button{width:46px;height:46px;border:1px solid var(--ligne);background:#fff;font-size:20px;cursor:pointer;color:var(--ink)}
-.arrows button:hover{border-color:var(--noir)}
-.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
-.strip>*{flex:0 0 clamp(220px,24vw,280px);scroll-snap-align:start}
-.strip img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--blush)}
-/* services */
-.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 24px;margin-top:40px}
-.svc a{text-decoration:none;text-align:center;display:grid;justify-items:center;gap:12px}
-.svc img{width:min(100%,170px);aspect-ratio:1;border-radius:50%;object-fit:cover;transition:transform .3s}
-.svc a:hover img{transform:scale(1.04)}
-.svc span{font-size:16px;letter-spacing:.04em}
-.svc small{font-size:15px;color:var(--gris);max-width:22ch;line-height:1.45}
-.svc em{font-style:normal;font-size:14px;font-weight:500;letter-spacing:.06em;color:var(--rosef);border-bottom:1px solid currentColor;padding-bottom:2px}
-.tease{display:flex;flex-direction:column;justify-content:flex-end;gap:14px;aspect-ratio:4/5;padding:26px;background:var(--noir) center/cover;color:#fff;text-decoration:none;position:relative;overflow:hidden}
-.tease::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(31,31,32,.45),rgba(31,31,32,.95))}
-.tease>*{position:relative}
-.tease svg{width:30px;height:30px;color:var(--rose)}
-.tease b{font:400 24px/1.2 "Bodoni Moda",serif}
-.tease span{font-size:15px;color:#dedbd9}
-.tease em{font-style:normal;font-weight:500;font-size:14px;letter-spacing:.06em;color:var(--rose)}
-.follow{background:var(--rose)}
-.follow .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
-.fcard{display:flex;flex-direction:column;background:#fff;color:var(--ink);text-decoration:none;transition:transform .25s}
-.fcard:hover{transform:translateY(-4px)}
-.fcard .ph{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:#fff}
-.fcard .ph img{width:100%;aspect-ratio:16/27;object-fit:cover}
-.fcard .ph.one{grid-template-columns:minmax(0,1fr)}
-.fcard .ph.one img{aspect-ratio:16/9;object-position:50% 30%}
-.fcard div.tx{padding:22px 22px 26px;display:grid;gap:8px;flex:1}
-.fcard h3{display:flex;align-items:center;gap:10px;font:400 21px/1.2 Cinzel,serif}
-.fcard h3 svg{width:22px;height:22px;flex:none}
-.fcard p{color:var(--gris);font-size:16px}
-.fcard em{margin-top:auto;padding-top:8px;font-style:normal;font-weight:500;font-size:14px;letter-spacing:.06em;color:var(--rosef)}
-.about .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-
-.center{text-align:center}
-.center .lead{margin-inline:auto}
-.after{margin-top:40px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-/* about */
-.about{background:var(--ardoise);color:#fff}
-.about .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
-.about h2{color:var(--rose)}
-.about p{color:#dedbd9;margin-top:16px;max-width:60ch}
-.about .pics{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
-.about .pics img{width:100%;aspect-ratio:3/4;object-fit:cover}
-.about .pics img:last-child{margin-top:48px}
-.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;margin-top:28px}
-.facts div{border-top:1px solid rgba(252,188,178,.4);padding-top:12px;font-size:16px;color:#dedbd9}
-.facts strong{display:block;font:400 18px/1.3 Cinzel,serif;color:#fff;margin-bottom:4px}
-.team{display:block;margin-top:clamp(36px,5vw,56px)}
-.team img{width:100%;aspect-ratio:20/9;object-fit:cover}
-.team p{font-size:15px;margin-top:10px;color:#bdb8b6}
-/* reviews */
-.revs .strip>*{flex-basis:clamp(270px,30vw,360px)}
-.rev{background:var(--blush);padding:28px 26px;display:flex;flex-direction:column;gap:16px;height:100%}
-.rev q{font:400 19px/1.45 "Bodoni Moda",serif;quotes:"« " " »"}
-.rev small{margin-top:auto;font-size:14px;color:var(--gris)}
-/* faq */
-.faq{background:#faf6f5}
-.faq .wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(24px,5vw,72px);align-items:start}
-.faq-side{position:sticky;top:96px}
-.faq-side .btn{margin-top:24px}
-details{border-bottom:1px solid var(--ligne)}
-details:first-of-type{border-top:1px solid var(--ligne)}
-summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:20px 0;font-weight:400;font-size:18px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font:300 26px/1 Jost,sans-serif;color:var(--rosef);flex:none;width:20px;margin-right:4px;text-align:center;transition:transform .2s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{padding:0 0 22px;color:var(--gris);max-width:64ch}
-details p a{color:var(--rosef)}
-/* info + form */
-.contact{background:var(--noir);color:#fff}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,80px)}
-.contact h2{color:var(--rose)}
-.info{display:grid;gap:22px;margin-top:28px;font-size:16px;color:#dedbd9}
-.info strong{display:block;font:400 15px/1.3 Cinzel,serif;letter-spacing:.08em;color:#fff;margin-bottom:6px}
-.info a{color:var(--rose)}
-.hours{display:grid;grid-template-columns:auto auto;justify-content:start;gap:2px 24px}
-.hours span:nth-child(even){font-variant-numeric:tabular-nums;white-space:nowrap}
-.hours .auj{color:var(--rose)}
-form{background:#fff;color:var(--ink);padding:clamp(24px,4vw,44px);display:grid;gap:18px}
-form h3{font:400 24px/1.2 Cinzel,serif}
-form .lead{margin-top:-8px;font-size:16px}
-.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
-label{display:grid;gap:6px;font-size:15px;font-weight:400}
-label i{font-style:normal;color:var(--rosef)}
-input,select,textarea{font:300 16px/1.4 Jost,sans-serif;color:var(--ink);background:#fff;border:1px solid #cfc6c4;padding:13px 14px;width:100%;border-radius:0}
-textarea{min-height:110px;resize:vertical}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--noir);box-shadow:0 0 0 3px var(--blush)}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips label{display:block}
-.chips input{position:absolute;opacity:0;width:1px;height:1px}
-.chips span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid #cfc6c4;cursor:pointer;font-size:15px}
-.chips input:checked+span{background:var(--noir);border-color:var(--noir);color:#fff}
-.chips input:focus-visible+span{outline:2px solid var(--rosef);outline-offset:2px}
-.consent{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--gris);font-weight:300}
-.consent input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--noir)}
+.hero{position:relative;margin:0 -14px;text-align:center}
+.hero .im{position:relative}
+.hero img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 0}
+.hero .im::after{content:"";position:absolute;left:0;right:0;bottom:0;height:45%;background:linear-gradient(180deg,rgba(31,31,32,0),var(--noir))}
+.hero .id{position:relative;z-index:1;margin-top:-58px;padding:0 22px}
+.pill{display:inline-block;border:1px solid rgba(252,188,178,.6);color:var(--rose);border-radius:99px;padding:5px 14px;font-size:12px;font-weight:500;letter-spacing:.14em}
+h1{margin:12px 0 0;font:400 min(9vw,38px)/1.05 Cinzel,"Times New Roman",serif;letter-spacing:.06em;color:#fff}
+.role{margin:6px 0 0;font-size:15px;font-weight:400;color:#fff}
+.tag{margin:12px auto 0;max-width:30ch;font:400 17px/1.45 "Bodoni Moda",Didot,serif;color:var(--doux)}
+.stars{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:14px;color:var(--doux)}
+.stars b{color:var(--rose);letter-spacing:2px;font-weight:400}
+/* cards */
+h2{margin:30px 4px 12px;font:500 15px/1 Cinzel,serif;letter-spacing:.12em;color:#fff}
+.card{display:grid;grid-template-columns:40% minmax(0,1fr);min-height:150px;margin-bottom:12px;background:linear-gradient(120deg,var(--ardoise),var(--ardoise2));border:1px solid rgba(255,255,255,.06);border-radius:16px;overflow:hidden;position:relative;transition:transform .2s,border-color .2s}
+a.card:hover{transform:translateY(-2px);border-color:rgba(252,188,178,.35)}
+.card.top{border-color:rgba(252,188,178,.7);margin-top:26px}
+.card .ph{position:relative}
+.card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(49,53,61,0) 55%,var(--ardoise))}
+.card .tx{padding:16px 16px 16px 12px;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.lab{font-size:11px;font-weight:500;letter-spacing:.14em;color:var(--rose)}
+.card h3{margin:0;font:400 22px/1.15 Cinzel,serif;color:#fff}
+.card p{margin:0;font-size:14px;color:var(--doux);line-height:1.4}
+.btn{align-self:flex-start;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;margin-top:10px;padding:0 18px;border-radius:99px;background:var(--rose);color:var(--noir);font:500 12.5px/1 Jost,sans-serif;letter-spacing:.1em;border:0;cursor:pointer;white-space:nowrap}
+.btn.ghost{background:transparent;color:var(--rose);border:1px solid rgba(252,188,178,.6)}
+.row{display:flex;flex-wrap:wrap;gap:0 8px}
+a.card:hover .btn{background:#fff}
+.btn svg{width:15px;height:15px;flex:none}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+/* call-back form */
+.callback{margin:0 0 12px;background:var(--ardoise2);border:1px solid rgba(252,188,178,.35);border-radius:16px;padding:18px;display:none;scroll-margin-top:16px}
+.callback.open{display:block}
+.callback p.h{margin:0 0 12px;font:400 18px/1.2 Cinzel,serif;color:#fff}
+form{display:grid;gap:10px}
+label{display:grid;gap:4px;font-size:13px;color:var(--doux)}
+input,textarea{font:300 16px/1.4 Jost,sans-serif;color:#fff;background:var(--noir);border:1px solid #4a4e57;border-radius:10px;padding:11px 12px;width:100%}
+textarea{min-height:76px;resize:vertical}
+input:focus,textarea:focus{outline:none;border-color:var(--rose)}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:12.5px;line-height:1.4}
+.consent input{width:18px;height:18px;flex:none;margin-top:1px;accent-color:var(--rose)}
 .hp{position:absolute;left:-9999px}
-.msg{padding:14px 16px;font-size:15px;display:none}
-.msg.ok{display:block;background:#e8f4ec;color:#1d5a35}
-.msg.err{display:block;background:var(--blush);color:#7a2f25}
-form .btn{width:100%}
-.reassure{font-size:14px;color:var(--gris);text-align:center}
+.msg{display:none;font-size:14px;padding:10px 12px;border-radius:10px}
+.msg.ok{display:block;background:#23402f;color:#cdebd6}
+.msg.err{display:block;background:#4a2a26;color:var(--blush)}
+.msg a{color:var(--rose)}
+form .btn{width:100%;margin-top:4px;min-height:46px}
 /* footer */
-footer{background:var(--rose);color:var(--noir);text-align:center;padding:40px max(5vw,16px) 110px;font-size:15px}
-footer .logo{font-size:20px}
-footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;margin:18px 0}
-footer nav a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
-footer nav a:hover{text-decoration:underline}
-footer p{color:#4a3d3a}
-/* sticky mobile bar */
-.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;grid-template-columns:1.4fr 1fr 1fr;background:var(--noir);border-top:1px solid #3a3a3c;padding-bottom:env(safe-area-inset-bottom,0px)}
-.dock a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:60px;color:#fff;text-decoration:none;font-size:13px;letter-spacing:.04em}
-.dock a:first-child{background:var(--rose);color:var(--noir);font-weight:500}
-.dock svg{width:20px;height:20px}
-@media (max-width:900px){
-.top nav{display:none}
-.hero .wrap,.trust .wrap,.about .wrap,.faq .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}
-.hero .wrap{gap:0}
-.hero-txt{display:contents}
-.hero h1{order:1;padding-top:clamp(32px,6vw,56px)}
-.hero-img{order:2;width:100%;margin:22px 0 4px!important}
-.hero-img img{width:100%;height:clamp(280px,62vw,440px);object-fit:cover;object-position:50% 6%}
-.hero .sub,.hero .note,.hero .ctas,.hero .open,.hero .socials{order:3}
-.hero .socials{padding-bottom:36px}
-.faq-side{position:static}
-.svc{grid-template-columns:repeat(2,minmax(0,1fr))}
-.follow .grid{grid-template-columns:minmax(0,1fr)}
-.dock{display:grid}
-}
-@media (max-width:600px){
-body{font-size:16px}
-.top .btn{display:none}
-.hero h1{font-size:clamp(31px,8.6vw,40px)}
-.ctas .btn{flex:1 1 100%}
-.row{grid-template-columns:minmax(0,1fr)}
-.facts{grid-template-columns:minmax(0,1fr)}
-.bar{grid-template-columns:6.5em minmax(0,1fr) 2.6em;gap:10px}
-.svc{gap:28px 14px}
-.arrows{display:none}
-.rev q{font-size:17px}
-.rev{padding:24px 22px}
-}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.foot{text-align:center;margin-top:30px}
+.icons{display:flex;justify-content:center;gap:12px}
+.icons a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--ardoise);color:#fff;transition:background .2s,color .2s}
+.icons a:hover{background:var(--rose);color:var(--noir)}
+.icons svg{width:19px;height:19px}
+.addr{display:inline-block;margin-top:18px;font-size:13.5px;color:var(--doux);line-height:1.6}
+.addr:hover{color:var(--rose)}
+.copy{margin:10px 0 0;font-size:12px;color:#8a8582}
+@media (min-width:600px){.page{padding-top:24px}.hero .im{border-radius:20px;overflow:hidden}.hero{margin:0}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
+<main class="page">
 
-<header class="top">
-  <div class="wrap">
-    <a class="logo" href="#accueil">Institut Debby<small>Institut &amp; Académie</small></a>
-    <nav aria-label="Sections">
-      <a href="#realisations">Réalisations</a>
-      <a href="#prestations">Prestations</a>
-      <a href="#avis">Avis</a>
-      <a href="#suivre">Nous suivre</a>
-      <a href="#questions">Questions</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a class="btn btn-rose" data-planity href="https://www.planity.com/institut-academie-debby-94510-la-queue-en-brie" target="_blank" rel="noopener">Réserver</a>
-  </div>
-</header>
-
-<main id="accueil">
-<section class="hero">
-  <div class="wrap">
-    <div class="hero-txt">
-      <h1><span>Des mains élégantes.</span> <span>Des ongles impeccables.</span> <span>Une beauté qui dure.</span></h1>
-      <p class="sub">L’institut de La Queue-en-Brie où chaque pose est pensée pour vous. Découvrez nos dernières créations, entrez dans les coulisses et laissez-vous conseiller.</p>
-      <a class="note" href="#avis"><span class="stars" aria-hidden="true">★★★★★</span><span><b>4,8/5</b> · 100 avis vérifiés Planity</span></a>
-      <div class="ctas">
-        <a class="btn btn-rose" data-planity href="https://www.planity.com/institut-academie-debby-94510-la-queue-en-brie" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Réserver en ligne 24h/24</a>
-        <a class="btn btn-ligne" href="https://www.instagram.com/institut_academie_debby/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>Voir nos créations</a>
-      </div>
-      <p class="open" id="open"><i></i><span>Lun–ven 9h30–20h · sam 8h30–20h</span></p>
-      <div class="socials">
-        <a href="https://www.facebook.com/debby.nails.3532" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.5-1 1-1h2.4V2.2L14.6 2C11.3 2 10.6 4.4 10.6 6v2.5H8v3.7h2.6V22H14v-9.8h2.9l.4-3.7z"/></svg>Rejoindre la communauté</a>
-        <a href="https://www.institut-debby.com/?utm_source=landing&amp;utm_medium=social" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>Découvrir l’institut</a>
-        <a href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v11H8l-4 4z"/></svg>Demander conseil</a>
-      </div>
+  <header class="hero">
+    <div class="im"><img src="images/debby-hero.webp" width="900" height="899" alt="Debby, fondatrice de l'Institut & Académie Debby"></div>
+    <div class="id">
+      <span class="pill">LA QUEUE-EN-BRIE</span>
+      <h1>Institut Debby</h1>
+      <p class="role">Institut &amp; Académie · Beauté et bien-être</p>
+      <p class="tag">Des mains élégantes, des ongles impeccables, une beauté qui dure.</p>
+      <a class="stars" data-planity href="https://www.planity.com/institut-academie-debby-94510-la-queue-en-brie" target="_blank" rel="noopener"><b>★★★★★</b>4,8/5 · 100 avis Planity</a>
     </div>
-    <figure class="hero-img" style="margin:0">
-      <img src="images/debby-hero.webp" width="900" height="899" alt="Debby, fondatrice de l'Institut & Académie Debby, en tenue noire avec une fleur blanche">
-    </figure>
-  </div>
-</section>
+  </header>
 
-<section class="trust band" aria-labelledby="t-trust">
-  <div class="wrap">
-    <div>
-      <h2 id="t-trust">Ce que disent nos clientes</h2>
-      <div class="score"><b>4,8</b><span>sur 5<br>100 avis Planity</span></div>
+  <a class="card top" data-planity href="https://www.planity.com/institut-academie-debby-94510-la-queue-en-brie" target="_blank" rel="noopener">
+    <div class="ph"><img src="images/realisation-02.webp" alt="" width="560" height="700"></div>
+    <div class="tx">
+      <span class="lab">EN LIGNE 24H/24</span>
+      <h3>Prendre <span style="white-space:nowrap">rendez-vous</span></h3>
+      <p>Choisissez votre soin et votre créneau.</p>
+      <span class="btn">RÉSERVER SUR PLANITY</span>
     </div>
-    <div>
-      <div class="bars" id="bars"></div>
-      <p class="src">Notes détaillées laissées par les clientes après leur rendez-vous, sur Planity.</p>
-    </div>
-  </div>
-</section>
+  </a>
 
-<section class="band" id="realisations" aria-labelledby="t-real">
-  <div class="wrap">
-    <div class="head">
-      <div>
-        <h2 id="t-real">Un avant-goût de nos créations</h2>
-        <p class="lead">Du nude le plus naturel aux couleurs les plus audacieuses : voici quelques poses réalisées à l’institut. La suite, les nouveautés et les coulisses vous attendent sur Instagram.</p>
-      </div>
-      <div class="arrows"><button type="button" data-dir="-1" data-for="g-real" aria-label="Photos précédentes">←</button><button type="button" data-dir="1" data-for="g-real" aria-label="Photos suivantes">→</button></div>
-    </div>
-    <div class="strip" id="g-real" tabindex="0" aria-label="Galerie de réalisations"></div>
-    <div class="after"><a class="btn btn-noir" href="https://www.instagram.com/institut_academie_debby/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>Voir toutes nos créations</a></div>
-  </div>
-</section>
+  <h2>Nous découvrir</h2>
 
-<section class="band center" id="prestations" aria-labelledby="t-presta" style="padding-top:0">
-  <div class="wrap">
-    <h2 id="t-presta">Tout un univers de soins</h2>
-    <p class="lead">Des mains aux pieds, du regard au sourire : chaque soin est adapté à vous. Explorez nos univers sur le site, ou dites-nous ce dont vous rêvez.</p>
-    <div class="svc" id="svc"></div>
-    <div class="after"><a class="btn btn-noir" href="https://www.institut-debby.com/?utm_source=landing&amp;utm_medium=social" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>Découvrir l’institut</a><a class="btn" style="border-color:var(--noir)" href="#contact">Demander conseil</a></div>
-  </div>
-</section>
-
-<section class="about band" aria-labelledby="t-about">
-  <div class="wrap">
-    <div class="pics">
-      <img src="images/debby-portrait.webp" width="760" height="1140" alt="Portrait de Debby, prothésiste ongulaire" loading="lazy">
-      <img src="images/debby-mains.webp" width="760" height="901" alt="Mains de Debby avec une pose longue rose et ses pinceaux" loading="lazy">
+  <a class="card" href="https://www.instagram.com/institut_academie_debby/" target="_blank" rel="noopener">
+    <div class="ph"><img src="images/realisation-08.webp" alt="" width="560" height="700" loading="lazy"></div>
+    <div class="tx">
+      <span class="lab">NOS CRÉATIONS</span>
+      <h3>Instagram</h3>
+      <p>Nouvelles poses, avant/après et coulisses.</p>
+      <span class="btn">VOIR LE PROFIL</span>
     </div>
-    <div>
-      <h2 id="t-about">Debby et son équipe</h2>
-      <p>L'Institut Debby est né d'une passion profonde pour la beauté, le soin et le bien-être. Chaque prestation est pensée pour offrir une expérience douce, professionnelle et personnalisée : un lieu où l'on se sent bien, écoutée et valorisée.</p>
-      <p>Debby s'est formée un peu partout dans le monde et transmet aujourd'hui son savoir-faire au sein de l'Académie. Une entreprise familiale, où l'on prend le temps de vous conseiller.</p>
-      <div class="facts">
-        <div><strong>Hygiène</strong>Outils désinfectés et nettoyés après chaque cliente.</div>
-        <div><strong>Conseil</strong>Forme, longueur, couleur : on choisit ensemble ce qui vous va.</div>
-        <div><strong>Confort</strong>Fauteuil confortable et table de soins dédiée aux massages et épilations.</div>
-        <div><strong>Académie</strong>Formations en prothésie ongulaire et en soin du visage.</div>
-      </div>
-      <div class="links"><a class="btn btn-rose" href="https://www.institut-debby.com/sobre?utm_source=landing&amp;utm_medium=social" target="_blank" rel="noopener">Notre histoire</a><a class="btn btn-ligne" href="https://www.institut-debby.com/services-4?utm_source=landing&amp;utm_medium=social" target="_blank" rel="noopener">Les formations de l’Académie</a></div>
-    </div>
-  </div>
-  <figure class="wrap team" style="margin-inline:auto">
-    <img src="images/equipe.webp" width="1200" height="540" alt="L'équipe de l'Institut Debby en tenue rose" loading="lazy">
-    <figcaption><p>L'équipe de l'institut.</p></figcaption>
-  </figure>
-</section>
+  </a>
 
-<section class="band revs" id="avis" aria-labelledby="t-avis">
-  <div class="wrap">
-    <div class="head">
-      <div>
-        <h2 id="t-avis">Elles sont venues, elles reviennent</h2>
-        <p class="lead">Extraits d'avis publiés sur Planity par des clientes après leur rendez-vous (seule l'orthographe a été corrigée).</p>
-      </div>
-      <div class="arrows"><button type="button" data-dir="-1" data-for="g-avis" aria-label="Avis précédents">←</button><button type="button" data-dir="1" data-for="g-avis" aria-label="Avis suivants">→</button></div>
+  <a class="card" href="https://www.facebook.com/debby.nails.3532" target="_blank" rel="noopener">
+    <div class="ph"><img src="images/equipe.webp" alt="" width="1200" height="540" loading="lazy" style="object-position:22% 40%"></div>
+    <div class="tx">
+      <span class="lab">COMMUNAUTÉ</span>
+      <h3>Facebook</h3>
+      <p>Les actualités de l'institut et de l'équipe.</p>
+      <span class="btn">NOUS REJOINDRE</span>
     </div>
-    <div class="strip" id="g-avis" tabindex="0" aria-label="Avis clientes"></div>
-    <div class="after"><a class="btn btn-noir" href="https://www.planity.com/institut-academie-debby-94510-la-queue-en-brie#avis" target="_blank" rel="noopener">Lire les 100 avis sur Planity</a></div>
-  </div>
-</section>
+  </a>
 
-<section class="follow band" id="suivre" aria-labelledby="t-follow">
-  <div class="wrap">
-    <h2 id="t-follow">Entrez dans les coulisses</h2>
-    <p class="lead" style="color:#4a3d3a">Nouvelles créations, petits secrets de pose, l’équipe au travail : suivez la vie de l’institut là où vous préférez.</p>
-    <div class="grid">
-      <a class="fcard" href="https://www.instagram.com/institut_academie_debby/" target="_blank" rel="noopener">
-        <div class="ph"><img src="images/realisation-06.webp" alt="" loading="lazy"><img src="images/realisation-08.webp" alt="" loading="lazy"><img src="images/realisation-11.webp" alt="" loading="lazy"></div>
-        <div class="tx"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>Instagram</h3><p>Les poses de la semaine, les avant/après et les tendances du moment.</p><em>@institut_academie_debby →</em></div>
-      </a>
-      <a class="fcard" href="https://www.facebook.com/debby.nails.3532" target="_blank" rel="noopener">
-        <div class="ph one"><img src="images/equipe.webp" alt="" loading="lazy"></div>
-        <div class="tx"><h3><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.5-1 1-1h2.4V2.2L14.6 2C11.3 2 10.6 4.4 10.6 6v2.5H8v3.7h2.6V22H14v-9.8h2.9l.4-3.7z"/></svg>Facebook</h3><p>Une communauté de plus de 1 300 abonnés, les actualités de l’institut et de l’Académie.</p><em>Rejoindre la page →</em></div>
-      </a>
-      <a class="fcard" href="https://www.institut-debby.com/?utm_source=landing&amp;utm_medium=social" target="_blank" rel="noopener">
-        <div class="ph one"><img src="images/debby-mains.webp" alt="" loading="lazy"></div>
-        <div class="tx"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>Le site</h3><p>Toutes nos prestations, l’histoire de Debby et les formations de l’Académie.</p><em>Visiter le site →</em></div>
-      </a>
+  <a class="card" data-site href="https://www.institut-debby.com/" target="_blank" rel="noopener">
+    <div class="ph"><img src="images/presta-visage.webp" alt="" width="440" height="440" loading="lazy"></div>
+    <div class="tx">
+      <span class="lab">L'INSTITUT</span>
+      <h3>Notre site</h3>
+      <p>Prestations, histoire et informations pratiques.</p>
+      <span class="btn">VISITER LE SITE</span>
     </div>
-  </div>
-</section>
+  </a>
 
-<section class="faq band" id="questions" aria-labelledby="t-faq">
-  <div class="wrap">
-    <div class="faq-side">
-      <h2 id="t-faq">Vos questions avant de venir</h2>
-      <p class="lead">Une hésitation ? Les réponses sont ici. Sinon, laissez-nous vos coordonnées et nous vous rappelons.</p>
-      <a class="btn btn-noir" href="#contact">Être rappelée</a>
+  <a class="card" data-site href="https://www.institut-debby.com/services-4" target="_blank" rel="noopener">
+    <div class="ph"><img src="images/debby-mains.webp" alt="" width="760" height="901" loading="lazy" style="object-position:50% 45%"></div>
+    <div class="tx">
+      <span class="lab">FORMATIONS</span>
+      <h3>L'Académie</h3>
+      <p>Apprenez la prothésie ongulaire avec Debby.</p>
+      <span class="btn">DÉCOUVRIR</span>
     </div>
-    <div id="faqs"></div>
-  </div>
-</section>
+  </a>
 
-<section class="contact band" id="contact" aria-labelledby="t-contact">
-  <div class="wrap">
-    <div>
-      <h2 id="t-contact">Venir à l'institut</h2>
-      <div class="info">
-        <div><strong>Adresse</strong>58 Rue Jean Jaurès, 94510 La Queue-en-Brie<br><a href="https://www.google.com/maps/search/?api=1&amp;query=58+Rue+Jean+Jaur%C3%A8s+94510+La+Queue-en-Brie" target="_blank" rel="noopener">Ouvrir l'itinéraire</a></div>
-        <div><strong>En bus</strong>Lignes 437 et 432, arrêt Église (environ 140 m). Ligne 207, arrêt Paul Valéry (environ 180 m).</div>
-        <div><strong>Horaires</strong><div class="hours" id="hours"></div></div>
-        <div><strong>Contact</strong><a href="tel:+33613056669">06 13 05 66 69</a><br><a href="mailto:sosdebbynails@gmail.com">sosdebbynails@gmail.com</a></div>
-      </div>
-    </div>
+  <h2>Contact</h2>
 
-    <form id="form" action="contact.php" method="post" novalidate>
-      <h3>Laissez-nous vos coordonnées</h3>
-      <p class="lead">Vous hésitez entre deux styles, vous avez vu une pose sur Instagram, ou vous voulez un devis pour une formation ? Décrivez-nous votre envie : nous vous rappelons au moment qui vous arrange.</p>
+  <div class="card">
+    <div class="ph"><img src="images/debby-portrait.webp" alt="" width="760" height="1140" loading="lazy" style="object-position:50% 15%"></div>
+    <div class="tx">
+      <span class="lab">UNE QUESTION ?</span>
+      <h3>Parlons-en</h3>
+      <p>Conseils, rendez-vous, devis de formation.</p>
       <div class="row">
-        <label for="f-prenom"><span>Prénom <i>*</i></span><input id="f-prenom" name="prenom" autocomplete="given-name" required></label>
-        <label for="f-tel"><span>Téléphone <i>*</i></span><input id="f-tel" name="telephone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+        <a class="btn" href="tel:+33613056669"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>APPELER</a>
+        <button class="btn ghost" type="button" id="openForm" aria-expanded="false" aria-controls="callback">ÊTRE RAPPELÉE</button>
       </div>
-      <label for="f-email">E-mail<input id="f-email" name="email" type="email" autocomplete="email"></label>
-      <label for="f-sujet">Votre demande concerne
-        <select id="f-sujet" name="sujet">
-          <option>Ongles des mains (gel, acrylique, semi-permanent)</option>
-          <option>Beauté des pieds</option>
-          <option>Reconstruction des ongles naturels</option>
-          <option>Extensions de cils</option>
-          <option>Soin du visage</option>
-          <option>Massage</option>
-          <option>Épilation à la cire</option>
-          <option>Épilation laser</option>
-          <option>Blanchiment dentaire</option>
-          <option>Minceur et radiofréquence</option>
-          <option>Formation à l'Académie</option>
-          <option>Autre question</option>
-        </select>
-      </label>
-      <div>
-        <p style="font-size:15px;font-weight:400;margin-bottom:8px">Quand vous rappeler ?</p>
-        <div class="chips" role="group" aria-label="Moment de rappel">
-          <label><input type="radio" name="rappel" value="Matin" checked><span>Matin</span></label>
-          <label><input type="radio" name="rappel" value="Midi"><span>Midi</span></label>
-          <label><input type="radio" name="rappel" value="Après-midi"><span>Après-midi</span></label>
-          <label><input type="radio" name="rappel" value="Soir"><span>Soir</span></label>
-        </div>
-      </div>
-      <label for="f-msg">Message<textarea id="f-msg" name="message" placeholder="Ex. : j’ai adoré la french rosée de votre Instagram, mes ongles sont fragiles…"></textarea></label>
-      <label class="hp" aria-hidden="true">Ne pas remplir<input name="site" tabindex="-1" autocomplete="off"></label>
-      <label class="consent" for="f-ok"><input id="f-ok" name="consentement" type="checkbox" value="oui" required><span>J'accepte d'être recontactée par l'Institut Debby au sujet de ma demande. Mes données restent confidentielles et ne sont jamais transmises à des tiers.</span></label>
-      <div class="msg" id="msg" role="status" aria-live="polite"></div>
-      <button class="btn btn-noir" type="submit" id="send">Envoyer ma demande</button>
-      <p class="reassure">Vous préférez réserver directement ? <a data-planity href="https://www.planity.com/institut-academie-debby-94510-la-queue-en-brie" target="_blank" rel="noopener">Planity, 24h/24</a></p>
-    </form>
+    </div>
   </div>
-</section>
+
+  <section class="callback" id="callback" aria-label="Demande de rappel">
+    <p class="h">Nous vous rappelons</p>
+    <form id="form" action="contact.php" method="post" novalidate>
+      <label for="f-prenom">Prénom<input id="f-prenom" name="prenom" autocomplete="given-name" required></label>
+      <label for="f-tel">Téléphone<input id="f-tel" name="telephone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+      <label for="f-msg">Votre demande (facultatif)<textarea id="f-msg" name="message" placeholder="Ex. : une pose gel naturelle, une formation…"></textarea></label>
+      <input type="hidden" name="sujet" value="Demande de rappel (lien en bio)">
+      <input type="hidden" name="rappel" value="Dès que possible">
+      <label class="hp" aria-hidden="true">Ne pas remplir<input name="site" tabindex="-1" autocomplete="off"></label>
+      <label class="consent" for="f-ok"><input id="f-ok" name="consentement" type="checkbox" value="oui"><span>J'accepte d'être recontactée au sujet de ma demande. Mes données restent confidentielles.</span></label>
+      <div class="msg" id="msg" role="status" aria-live="polite"></div>
+      <button class="btn" type="submit" id="send">ENVOYER</button>
+    </form>
+  </section>
+
+  <footer class="foot">
+    <div class="icons">
+      <a href="https://www.instagram.com/institut_academie_debby/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+      <a href="https://www.facebook.com/debby.nails.3532" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.5-1 1-1h2.4V2.2L14.6 2C11.3 2 10.6 4.4 10.6 6v2.5H8v3.7h2.6V22H14v-9.8h2.9l.4-3.7z"/></svg></a>
+      <a data-site href="https://www.institut-debby.com/" target="_blank" rel="noopener" aria-label="Site web"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></a>
+      <a href="tel:+33613056669" aria-label="Téléphone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+    </div>
+    <a class="addr" href="https://www.google.com/maps/search/?api=1&amp;query=58+Rue+Jean+Jaur%C3%A8s+94510+La+Queue-en-Brie" target="_blank" rel="noopener">58 Rue Jean Jaurès, 94510 La Queue-en-Brie<br>Lun–ven 9h30–20h · Sam 8h30–20h</a>
+    <p class="copy">© Institut &amp; Académie Debby</p>
+  </footer>
 </main>
-
-<footer>
-  <a class="logo" href="#accueil">Institut &amp; Académie Debby</a>
-  <nav aria-label="Liens">
-    <a data-planity href="https://www.planity.com/institut-academie-debby-94510-la-queue-en-brie" target="_blank" rel="noopener">Réserver sur Planity</a>
-    <a href="https://www.institut-debby.com/?utm_source=landing&amp;utm_medium=social" target="_blank" rel="noopener">Site web</a>
-    <a href="https://www.instagram.com/institut_academie_debby/" target="_blank" rel="noopener">Instagram</a>
-    <a href="https://www.facebook.com/debby.nails.3532" target="_blank" rel="noopener">Facebook</a>
-    <a href="https://www.institut-debby.com/services-4?utm_source=landing&amp;utm_medium=social" target="_blank" rel="noopener">Formations</a>
-  </nav>
-  <p>58 Rue Jean Jaurès, 94510 La Queue-en-Brie · 06 13 05 66 69<br>SIRET 977 904 127 00023</p>
-</footer>
-
-<nav class="dock" aria-label="Actions rapides">
-  <a data-planity href="https://www.planity.com/institut-academie-debby-94510-la-queue-en-brie" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Réserver</a>
-  <a href="tel:+33613056669"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
-  <a href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v11H8l-4 4z"/></svg>Écrire</a>
-</nav>
 
 <script>
 {
-const PLANITY = 'https://www.planity.com/institut-academie-debby-94510-la-queue-en-brie';
-const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-
-// Planity links carry a campaign tag so bookings from social media can be counted
-const tag = (new URLSearchParams(location.search).get('utm_source')) || 'landing';
-document.querySelectorAll('a[data-planity]').forEach(a => {
+// Campaign tags: the source of the visit (e.g. ?utm_source=instagram) is passed on to Planity and the site
+const src = new URLSearchParams(location.search).get('utm_source') || 'linkinbio';
+const tag = (sel, campaign) => document.querySelectorAll(sel).forEach(a => {
   const u = new URL(a.getAttribute('href'));
-  u.searchParams.set('utm_source', tag); u.searchParams.set('utm_medium', 'social'); u.searchParams.set('utm_campaign', 'landing-reseaux');
+  u.searchParams.set('utm_source', src); u.searchParams.set('utm_medium', 'social'); u.searchParams.set('utm_campaign', campaign);
   a.href = u.toString();
 });
+tag('a[data-planity]', 'lien-bio-reservation');
+tag('a[data-site]', 'lien-bio-site');
 
-const ratings = [['Hygiène', 4.9], ['Accueil', 4.88], ['Ambiance', 4.82], ['Prestation', 4.78]];
-document.getElementById('bars').innerHTML = ratings.map(([k, v]) =>
-  `<div class="bar"><span>${k}</span><div><i style="width:${(v / 5 * 100).toFixed(1)}%"></i></div><em>${v.toFixed(1).replace('.', ',')}</em></div>`).join('');
+// Call-back form, revealed on demand
+const box = document.getElementById('callback'), opener = document.getElementById('openForm');
+opener.addEventListener('click', () => {
+  const open = box.classList.toggle('open');
+  opener.setAttribute('aria-expanded', open);
+  if (open) { box.scrollIntoView({behavior: 'smooth', block: 'start'}); document.getElementById('f-prenom').focus({preventScroll: true}); }
+});
 
-const alts = ['Pose nude rosé aux reflets nacrés', 'Ongles naturels effet baby boomer', 'Pose nude sur ongles courts', 'French manucure blanche', 'Pose nude avec nail art doré', 'French manucure classique', 'Pose naturelle rosée', 'Ongles longs en amande aux couleurs fluo', 'Ongles longs orange avec bagues', 'Pose rose vif avec motif marbré', 'Pose rouge avec décor doré', 'Pose bicolore rouge et nude'];
-document.getElementById('g-real').innerHTML = alts.map((a, i) =>
-  `<img src="images/realisation-${String(i + 1).padStart(2, '0')}.webp" width="560" height="700" alt="${esc(a)}" loading="lazy">`).join('')
-  + `<a class="tease" href="https://www.instagram.com/institut_academie_debby/" target="_blank" rel="noopener" style="background-image:url(images/realisation-08.webp)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg><b>La suite est sur Instagram</b><span>Nouvelles poses, avant/après et coulisses de l’institut.</span><em>Voir le profil →</em></a>`;
-
-const svc = [['manucure', 'Mains', 'Gel, acrylique, capsule américaine, nail art'], ['pedicure', 'Pieds', 'Semi-permanent, soin à la paraffine'], ['cils', 'Regard', 'Cil à cil, brésilien, volume russe'], ['visage', 'Visage', 'Soins bio : éclat, hydratation, anti-âge'], ['massage', 'Massages', 'Détente et drainage lymphatique'], ['epilation', 'Épilations', 'À la cire, femme et homme'], ['laser', 'Épilation laser', 'Des forfaits par zone'], ['dents', 'Sourire', 'Blanchiment dentaire']];
-const SITE = 'https://www.institut-debby.com/?utm_source=landing&utm_medium=social';
-document.getElementById('svc').innerHTML = svc.map(([f, n, d]) =>
-  `<a href="${SITE}" target="_blank" rel="noopener"><img src="images/presta-${f}.webp" width="440" height="440" alt="" loading="lazy"><span>${n}</span><small>${d}</small><em>Découvrir</em></a>`).join('');
-
-const avis = [
-  ['Excellent accueil, petit salon très propre. Debby est passionnée par son travail et cela se ressent. On sort toujours pleinement satisfaite, avec des ongles incroyables et résistants.', 'Cliente Planity'],
-  ['Accueil chaleureux, Deborah est une professionnelle hors pair, à l’écoute et à prendre soin de ses nouvelles clientes (première fois que je venais). Je recommande ! Allez-y les yeux fermés.', 'Nouvelle cliente, Planity'],
-  ['J’adore la pose cil à cil et le déroulement de la séance ! On se sent tout de suite à l’aise, écoutée et surtout dans un grand confort.', 'Extensions de cils, Planity'],
-  ['L’ambiance est vraiment très conviviale, la prestation d’une qualité exceptionnelle et l’institut est très joliment décoré et d’une extrême propreté.', 'Cliente Planity'],
-  ['J’ai fait un remplissage gel, un choix de couleurs à en perdre la tête. Très propre, stérilisé, minutieuse, à l’écoute et chaleureuse. Je recommande.', 'Remplissage gel, Planity'],
-  ['Accueil chaleureux. Prend soin de ses clientes. Ponctuelle. Prix corrects. Travail soigné et professionnel sur les ongles des mains et des pieds.', 'Mains et pieds, Planity'],
-  ['Tellement satisfaite de la prestation remplissage ongles, comme toujours c’est parfaitement exécuté et le rendu est sublime. Debby est aux petits soins.', 'Cliente fidèle, Planity'],
-  ['Parfait et surtout indolore.', 'Cliente Planity'],
-  ['Superbe accueil et une équipe professionnelle. Merci Debby pour ton savoir-faire et ton humour. Je recommande cet institut.', 'Cliente Planity, novembre 2026']
-];
-document.getElementById('g-avis').innerHTML = avis.map(([t, w]) =>
-  `<figure class="rev" style="margin:0"><span class="stars" aria-label="5 étoiles sur 5">★★★★★</span><q>${esc(t)}</q><small>${esc(w)}</small></figure>`).join('');
-
-const faqs = [
-  ['C’est ma première fois, je ne sais pas quoi choisir.', 'C’est très courant. Debby et l’équipe vous conseillent sur la technique (gel, acrylique, semi-permanent, capsule américaine), la forme et la couleur selon vos ongles et votre quotidien. Laissez-nous vos coordonnées via le <a href="#contact">formulaire</a> et nous vous rappelons pour vous orienter.'],
-  ['Mes ongles sont abîmés ou cassants. Est-ce possible ?', 'Oui. L’institut propose une reconstruction des ongles naturels, précédée d’un diagnostic des ongles pour définir le soin adapté.'],
-  ['Comment connaître le prix de ma prestation ?', 'Chaque prestation est adaptée à vos ongles et à vos envies. Le prix et la durée s’affichent sur Planity avant de valider, sans engagement, et le paiement se fait sur place. Pour un conseil personnalisé, laissez-nous vos coordonnées via le <a href="#contact">formulaire</a>.'],
-  ['Est-ce que c’est hygiénique ?', 'Les outils sont désinfectés et nettoyés après chaque cliente. L’hygiène est d’ailleurs le critère le mieux noté par nos clientes : 4,9/5 sur Planity.'],
-  ['Combien de temps tient une pose ?', 'Une pose en gel, en acrylique ou en semi-permanent tient plusieurs semaines, selon la pousse de vos ongles et votre quotidien. Nous vous indiquons quand revenir pour le remplissage.'],
-  ['Comment réserver ?', 'En ligne sur <a data-planity href="' + PLANITY + '" target="_blank" rel="noopener">Planity</a>, 24h/24, avec confirmation immédiate. Ou par téléphone au 06 13 05 66 69.'],
-  ['Puis-je modifier ou annuler mon rendez-vous ?', 'Oui, au moins 24 heures à l’avance. Appelez-nous et nous ajustons ou annulons votre rendez-vous.'],
-  ['Et si j’arrive en retard ?', 'Au-delà de 15 minutes de retard, le rendez-vous est annulé, car la prestation ne pourrait plus être réalisée correctement. En cas d’imprévu, prévenez-nous au plus vite.'],
-  ['Faut-il verser un acompte ?', 'Pour certaines prestations plus longues ou qui demandent une préparation spécifique, un acompte peut être demandé à la réservation. Les prestations ne sont pas remboursables : en cas de doute, appelez-nous avant de réserver.'],
-  ['Et si j’ai un souci après ma prestation ?', 'Contactez-nous dans les 7 jours. Nous examinons la situation et proposons si possible une retouche.'],
-  ['Je suis diabétique. Puis-je faire une beauté des pieds ?', 'Oui, l’institut prend en charge les pieds des personnes diabétiques, avec un soin à la paraffine. Signalez-le simplement lors de la réservation.'],
-  ['Proposez-vous des formations ?', 'Oui, l’Académie forme à la manucure russe, aux Popits F1, à la capsule américaine, au gel, à l’acrylique, au chablon et au semi-permanent, ainsi qu’au soin du visage. Choisissez « Formation à l’Académie » dans le <a href="#contact">formulaire</a> pour recevoir un devis.']
-];
-document.getElementById('faqs').innerHTML = faqs.map(([q, a], i) =>
-  `<details${i === 0 ? ' open' : ''}><summary>${esc(q)}</summary><p>${a}</p></details>`).join('');
-document.querySelectorAll('#faqs a[data-planity]').forEach(a => { const u = new URL(a.href); u.searchParams.set('utm_source', tag); u.searchParams.set('utm_medium', 'social'); u.searchParams.set('utm_campaign', 'landing-reseaux'); a.href = u.toString(); });
-
-// Opening hours, with today highlighted (Paris time)
-const days = ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'];
-const slots = {0: null, 1: [570, 1200], 2: [570, 1200], 3: [570, 1200], 4: [570, 1200], 5: [570, 1200], 6: [510, 1200]};
-const hm = m => `${Math.floor(m / 60)}h${m % 60 ? String(m % 60).padStart(2, '0') : ''}`;
-let d = new Date().getDay(), mins = new Date().getHours() * 60 + new Date().getMinutes();
-try {
-  const parts = new Intl.DateTimeFormat('en-GB', {timeZone: 'Europe/Paris', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'}).formatToParts(new Date());
-  const g = t => parts.find(p => p.type === t).value;
-  d = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(g('weekday'));
-  mins = +g('hour') * 60 + +g('minute');
-} catch (e) {}
-document.getElementById('hours').innerHTML = [1, 2, 3, 4, 5, 6, 0].map(i => {
-  const c = i === d ? ' class="auj"' : '';
-  return `<span${c}>${days[i]}</span><span${c}>${slots[i] ? hm(slots[i][0]) + ' – ' + hm(slots[i][1]) : 'Fermé'}</span>`;
-}).join('');
-const open = document.getElementById('open'), s = slots[d];
-if (s && mins >= s[0] && mins < s[1]) open.querySelector('span').textContent = `Ouvert maintenant · jusqu’à ${hm(s[1])}`;
-else {
-  open.classList.add('ferme');
-  let n = d, k = 0;
-  if (!(s && mins < s[0])) { do { n = (n + 1) % 7; k++; } while (!slots[n] && k < 7); }
-  open.querySelector('span').textContent = `Fermé · ouvre ${n === d ? 'aujourd’hui' : k === 1 ? 'demain' : days[n].toLowerCase()} à ${hm(slots[n][0])}`;
-}
-
-// Carousel arrows
-document.querySelectorAll('.arrows button').forEach(b => b.addEventListener('click', () => {
-  const el = document.getElementById(b.dataset.for);
-  el.scrollBy({left: +b.dataset.dir * el.clientWidth * 0.8, behavior: 'smooth'});
-}));
-document.querySelectorAll('.strip').forEach(el => el.addEventListener('keydown', e => {
-  if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); el.scrollBy({left: (e.key === 'ArrowRight' ? 1 : -1) * el.clientWidth * 0.8, behavior: 'smooth'}); }
-}));
-
-// Contact form: sends to contact.php on the hosting
 const form = document.getElementById('form'), msg = document.getElementById('msg'), send = document.getElementById('send');
 const show = (cls, html) => { msg.className = 'msg ' + cls; msg.innerHTML = html; };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 form.addEventListener('submit', async e => {
   e.preventDefault();
   const f = new FormData(form);
-  const tel = (f.get('telephone') || '').replace(/[^\d+]/g, '');
-  if (!f.get('prenom').trim()) return show('err', 'Merci d’indiquer votre prénom.'), form.prenom.focus();
-  if (tel.length < 9) return show('err', 'Merci d’indiquer un numéro de téléphone valide.'), form.telephone.focus();
-  if (f.get('email') && !/^\S+@\S+\.\S+$/.test(f.get('email'))) return show('err', 'L’adresse e-mail semble incomplète.'), form.email.focus();
-  if (!f.get('consentement')) return show('err', 'Merci de cocher la case pour que nous puissions vous recontacter.');
-  f.append('source', tag);
-  send.disabled = true; send.textContent = 'Envoi en cours…';
+  if (!String(f.get('prenom')).trim()) return show('err', 'Merci d’indiquer votre prénom.'), form.prenom.focus();
+  if (String(f.get('telephone')).replace(/[^\d]/g, '').length < 9) return show('err', 'Merci d’indiquer un numéro de téléphone valide.'), form.telephone.focus();
+  if (!f.get('consentement')) return show('err', 'Merci de cocher la case pour que nous puissions vous rappeler.');
+  f.append('source', src);
+  send.disabled = true; send.textContent = 'ENVOI…';
   try {
     const r = await fetch(form.action, {method: 'POST', body: f, headers: {'Accept': 'application/json'}});
     const j = await r.json();
-    if (!r.ok || !j.ok) throw new Error(j.error || 'erreur');
+    if (!r.ok || !j.ok) throw new Error();
     form.reset();
-    show('ok', `Merci ${esc(f.get('prenom'))} ! Votre demande est bien envoyée. Nous vous rappelons au moment choisi.`);
+    show('ok', `Merci ${esc(f.get('prenom'))} ! Nous vous rappelons très vite.`);
   } catch (err) {
-    show('err', 'Le message n’a pas pu être envoyé. Appelez-nous au <a href="tel:+33613056669">06 13 05 66 69</a> ou écrivez à sosdebbynails@gmail.com.');
-  } finally { send.disabled = false; send.textContent = 'Envoyer ma demande'; }
+    show('err', 'L’envoi n’a pas fonctionné. Appelez-nous au <a href="tel:+33613056669">06 13 05 66 69</a>.');
+  } finally { send.disabled = false; send.textContent = 'ENVOYER'; }
 });
 }
 </script>

@@ -158,6 +158,16 @@ form .btn{width:100%;margin-top:4px;min-height:46px}
     </div>
   </a>
 
+  <a class="card" href="#callback" id="openMentorat">
+    <div class="ph"><img src="images/mentorat.webp" alt="" width="560" height="700" loading="lazy" style="object-position:50% 40%"></div>
+    <div class="tx">
+      <span class="lab">ACCOMPAGNEMENT</span>
+      <h3>Mentorat</h3>
+      <p>Un accompagnement personnalisé avec Debby pour faire grandir votre activité.</p>
+      <span class="btn">EN SAVOIR PLUS</span>
+    </div>
+  </a>
+
   <h2>Contact</h2>
 
   <div class="card">
@@ -174,12 +184,12 @@ form .btn{width:100%;margin-top:4px;min-height:46px}
   </div>
 
   <section class="callback" id="callback" aria-label="Demande de rappel">
-    <p class="h">Nous vous rappelons</p>
+    <p class="h" id="cb-title">Nous vous rappelons</p>
     <form id="form" action="contact.php" method="post" novalidate>
       <label for="f-prenom">Prénom<input id="f-prenom" name="prenom" autocomplete="given-name" required></label>
       <label for="f-tel">Téléphone<input id="f-tel" name="telephone" type="tel" inputmode="tel" autocomplete="tel" required></label>
       <label for="f-msg">Votre demande (facultatif)<textarea id="f-msg" name="message" placeholder="Ex. : une pose gel naturelle, une formation…"></textarea></label>
-      <input type="hidden" name="sujet" value="Demande de rappel (lien en bio)">
+      <input type="hidden" name="sujet" id="f-sujet" value="Demande de rappel (lien en bio)">
       <input type="hidden" name="rappel" value="Dès que possible">
       <label class="hp" aria-hidden="true">Ne pas remplir<input name="site" tabindex="-1" autocomplete="off"></label>
       <label class="consent" for="f-ok"><input id="f-ok" name="consentement" type="checkbox" value="oui"><span>J'accepte d'être recontactée au sujet de ma demande. Mes données restent confidentielles.</span></label>
@@ -214,10 +224,17 @@ tag('a[data-site]', 'lien-bio-site');
 
 // Call-back form, revealed on demand
 const box = document.getElementById('callback'), opener = document.getElementById('openForm');
+const sujet = document.getElementById('f-sujet'), title = document.getElementById('cb-title');
+const reveal = () => { box.classList.add('open'); opener.setAttribute('aria-expanded', true); box.scrollIntoView({behavior: 'smooth', block: 'start'}); document.getElementById('f-prenom').focus({preventScroll: true}); };
 opener.addEventListener('click', () => {
-  const open = box.classList.toggle('open');
-  opener.setAttribute('aria-expanded', open);
-  if (open) { box.scrollIntoView({behavior: 'smooth', block: 'start'}); document.getElementById('f-prenom').focus({preventScroll: true}); }
+  sujet.value = 'Demande de rappel (lien en bio)'; title.textContent = 'Nous vous rappelons';
+  if (box.classList.contains('open')) { box.classList.remove('open'); opener.setAttribute('aria-expanded', false); } else reveal();
+});
+// Mentoring card: opens the same form, tagged as a mentoring request
+document.getElementById('openMentorat').addEventListener('click', e => {
+  e.preventDefault();
+  sujet.value = 'Demande de mentorat (lien en bio)'; title.textContent = 'Mentorat : parlons de votre projet';
+  reveal();
 });
 
 const form = document.getElementById('form'), msg = document.getElementById('msg'), send = document.getElementById('send');

@@ -9,7 +9,7 @@
  *                   sinon beaucoup d'hébergeurs bloquent l'envoi ou le classent en spam.
  */
 const DESTINATAIRE = 'sosdebbynails@gmail.com';
-const EXPEDITEUR   = 'no-reply@institut-debby.com';
+const EXPEDITEUR   = 'no-reply@starry-plum-panther-03.hostingersite.com';
 
 header('Content-Type: application/json; charset=utf-8');
 header('X-Content-Type-Options: nosniff');

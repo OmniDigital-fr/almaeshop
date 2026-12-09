@@ -33,3 +33,13 @@ Página estática (HTML + CSS + um pouco de JavaScript) e um pequeno script PHP 
 
 - Os preços "dès" vêm da página inicial do site. Alguns são diferentes dos da Planity (ex.: manucure simples a 15 € na Planity, "dès 35 €" no site).
 - O Instagram e o Facebook pedem login, por isso não foi possível recolher as fotos das publicações. As fotos de trabalhos vêm das fotos que o próprio instituto publicou na Planity. Para usar fotos do Instagram, substitua os ficheiros `images/realisation-01.webp` … `12.webp` (formato 4:5, 560 × 700 px).
+
+## Domínio final: da.institut-debby.com
+
+- No Hostinger, `da.institut-debby.com` está associado como domínio *parked* ao site `starry-plum-panther-03.hostingersite.com`. Os dois endereços mostram a mesma página.
+- No Wix (Domínios → institut-debby.com → Gerir registos DNS), crie este registo:
+  - Tipo **A**
+  - Nome **da**
+  - Valor **193.203.168.138** (servidor srv1582 do Hostinger)
+- O certificado SSL é emitido automaticamente depois de o DNS propagar.
+- `EXPEDITEUR` continua no domínio hostingersite: o SPF de institut-debby.com não autoriza o Hostinger a enviar emails.

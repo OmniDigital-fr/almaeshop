@@ -42,4 +42,4 @@ Página estática (HTML + CSS + um pouco de JavaScript) e um pequeno script PHP 
   - Nome **da**
   - Valor **193.203.168.138** (servidor srv1582 do Hostinger)
 - O certificado SSL é emitido automaticamente depois de o DNS propagar.
-- `EXPEDITEUR` continua no domínio hostingersite: o SPF de institut-debby.com não autoriza o Hostinger a enviar emails.
+- `EXPEDITEUR` continua no domínio hostingersite: institut-debby.com não tem registo SPF nem DKIM para o Hostinger, por isso os emails enviados com esse domínio iriam para o spam.

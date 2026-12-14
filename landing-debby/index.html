@@ -88,6 +88,10 @@ form .btn{width:100%;margin-top:4px;min-height:46px}
 .addr{display:inline-block;margin-top:18px;font-size:13.5px;color:var(--doux);line-height:1.6}
 .addr:hover{color:var(--rose)}
 .copy{margin:10px 0 0;font-size:12px;color:#8a8582}
+/* language switch */
+.lang{position:absolute;top:12px;right:12px;z-index:2;display:flex;padding:3px;border-radius:99px;background:rgba(31,31,32,.72);border:1px solid rgba(252,188,178,.45);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.lang button{min-width:40px;min-height:32px;border:0;border-radius:99px;background:transparent;color:var(--texte);font:500 12px/1 Jost,sans-serif;letter-spacing:.12em;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--rose);color:var(--noir)}
 @media (min-width:600px){.page{padding-top:24px}.hero .im{border-radius:20px;overflow:hidden}.hero{margin:0}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -96,105 +100,106 @@ form .btn{width:100%;margin-top:4px;min-height:46px}
 <main class="page">
 
   <header class="hero">
-    <div class="im"><img src="images/debby-hero.webp" width="900" height="899" alt="Debby, fondatrice de l'Institut & Académie Debby"></div>
+    <nav class="lang" aria-label="Langue · Língua"><button type="button" data-lang="fr" lang="fr" aria-pressed="true">FR</button><button type="button" data-lang="pt" lang="pt" aria-pressed="false">PT</button></nav>
+    <div class="im"><img src="images/debby-hero.webp" width="900" height="899" data-i18n-alt="heroAlt" alt="Debby, fondatrice de l'Institut & Académie Debby"></div>
     <div class="id">
       <span class="pill">LA QUEUE-EN-BRIE</span>
       <h1>Institut Debby</h1>
-      <p class="role">Institut &amp; Académie · Beauté et bien-être</p>
-      <p class="tag">L’élégance se révèle dans chaque détail.<br>Votre beauté, notre passion.</p>
-      <a class="stars" data-planity href="https://www.planity.com/institut-academie-debby-94510-la-queue-en-brie" target="_blank" rel="noopener"><b>★★★★★</b>4,8/5 · 100 avis Planity</a>
+      <p class="role" data-i18n="role">Institut &amp; Académie · Beauté et bien-être</p>
+      <p class="tag" data-i18n="tag">L’élégance se révèle dans chaque détail.<br>Votre beauté, notre passion.</p>
+      <a class="stars" data-planity href="https://www.planity.com/institut-academie-debby-94510-la-queue-en-brie" target="_blank" rel="noopener"><b>★★★★★</b><span data-i18n="stars">4,8/5 · 100 avis Planity</span></a>
     </div>
   </header>
 
   <a class="card top" data-planity href="https://www.planity.com/institut-academie-debby-94510-la-queue-en-brie" target="_blank" rel="noopener">
     <div class="ph"><img src="images/reservation-soins.webp" alt="" width="720" height="720"></div>
     <div class="tx">
-      <span class="lab">EN LIGNE 24H/24</span>
-      <h3>Prendre <span style="white-space:nowrap">rendez-vous</span></h3>
-      <p>Choisissez votre soin et votre créneau.</p>
-      <span class="btn">RÉSERVER SUR PLANITY</span>
+      <span class="lab" data-i18n="bookLab">EN LIGNE 24H/24</span>
+      <h3 data-i18n="bookH">Prendre <span style="white-space:nowrap">rendez-vous</span></h3>
+      <p data-i18n="bookP">Choisissez votre soin et votre créneau.</p>
+      <span class="btn" data-i18n="bookBtn">RÉSERVER SUR PLANITY</span>
     </div>
   </a>
 
-  <h2>Nous découvrir</h2>
+  <h2 data-i18n="discover">Nous découvrir</h2>
 
   <a class="card" href="https://www.instagram.com/institut_academie_debby/" target="_blank" rel="noopener">
     <div class="ph"><img src="images/instagram-ongles.webp" alt="" width="560" height="700" loading="lazy" style="object-position:40% 35%"></div>
     <div class="tx">
-      <span class="lab">NOS CRÉATIONS</span>
+      <span class="lab" data-i18n="igLab">NOS CRÉATIONS</span>
       <h3>Instagram</h3>
-      <p>Nouvelles poses, avant/après et coulisses.</p>
-      <span class="btn">VOIR LE PROFIL</span>
+      <p data-i18n="igP">Nouvelles poses, avant/après et coulisses.</p>
+      <span class="btn" data-i18n="igBtn">VOIR LE PROFIL</span>
     </div>
   </a>
 
   <a class="card" href="https://www.facebook.com/debby.nails.3532" target="_blank" rel="noopener">
     <div class="ph"><img src="images/instagram-equipe.webp" alt="" width="595" height="793" loading="lazy" style="object-position:50% 30%"></div>
     <div class="tx">
-      <span class="lab">COMMUNAUTÉ</span>
+      <span class="lab" data-i18n="fbLab">COMMUNAUTÉ</span>
       <h3>Facebook</h3>
-      <p>Les actualités de l'institut et de l'équipe.</p>
-      <span class="btn">NOUS REJOINDRE</span>
+      <p data-i18n="fbP">Les actualités de l'institut et de l'équipe.</p>
+      <span class="btn" data-i18n="fbBtn">NOUS REJOINDRE</span>
     </div>
   </a>
 
   <a class="card" data-site href="https://www.institut-debby.com/" target="_blank" rel="noopener">
     <div class="ph"><img src="images/presta-visage.webp" alt="" width="440" height="440" loading="lazy"></div>
     <div class="tx">
-      <span class="lab">L'INSTITUT</span>
-      <h3>Notre site</h3>
-      <p>Prestations, histoire et informations pratiques.</p>
-      <span class="btn">VISITER LE SITE</span>
+      <span class="lab" data-i18n="siteLab">L'INSTITUT</span>
+      <h3 data-i18n="siteH">Notre site</h3>
+      <p data-i18n="siteP">Prestations, histoire et informations pratiques.</p>
+      <span class="btn" data-i18n="siteBtn">VISITER LE SITE</span>
     </div>
   </a>
 
   <a class="card" data-site href="https://www.institut-debby.com/services-4" target="_blank" rel="noopener">
     <div class="ph"><img src="images/debby-mains.webp" alt="" width="760" height="901" loading="lazy" style="object-position:50% 45%"></div>
     <div class="tx">
-      <span class="lab">FORMATIONS</span>
-      <h3>L'Académie</h3>
-      <p>Apprenez la prothésie ongulaire avec Debby.</p>
-      <span class="btn">DÉCOUVRIR</span>
+      <span class="lab" data-i18n="acaLab">FORMATIONS</span>
+      <h3 data-i18n="acaH">L'Académie</h3>
+      <p data-i18n="acaP">Apprenez la prothésie ongulaire avec Debby.</p>
+      <span class="btn" data-i18n="acaBtn">DÉCOUVRIR</span>
     </div>
   </a>
 
   <a class="card" href="#callback" id="openMentorat">
     <div class="ph"><img src="images/mentorat.webp" alt="" width="560" height="700" loading="lazy" style="object-position:50% 40%"></div>
     <div class="tx">
-      <span class="lab">ACCOMPAGNEMENT</span>
-      <h3>Mentorat</h3>
-      <p>Un accompagnement personnalisé avec Debby pour faire grandir votre activité.</p>
-      <span class="btn">EN SAVOIR PLUS</span>
+      <span class="lab" data-i18n="menLab">ACCOMPAGNEMENT</span>
+      <h3 data-i18n="menH">Mentorat</h3>
+      <p data-i18n="menP">Un accompagnement personnalisé avec Debby pour faire grandir votre activité.</p>
+      <span class="btn" data-i18n="menBtn">EN SAVOIR PLUS</span>
     </div>
   </a>
 
-  <h2>Contact</h2>
+  <h2 data-i18n="contact">Contact</h2>
 
   <div class="card">
     <div class="ph"><img src="images/debby-portrait.webp" alt="" width="760" height="1140" loading="lazy" style="object-position:50% 15%"></div>
     <div class="tx">
-      <span class="lab">UNE QUESTION ?</span>
-      <h3>Parlons-en</h3>
-      <p>Conseils, rendez-vous, devis de formation.</p>
+      <span class="lab" data-i18n="qLab">UNE QUESTION ?</span>
+      <h3 data-i18n="qH">Parlons-en</h3>
+      <p data-i18n="qP">Conseils, rendez-vous, devis de formation.</p>
       <div class="row">
-        <a class="btn" href="tel:+33613056669"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>APPELER</a>
-        <button class="btn ghost" type="button" id="openForm" aria-expanded="false" aria-controls="callback">ÊTRE RAPPELÉE</button>
+        <a class="btn" href="tel:+33613056669"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span data-i18n="call">APPELER</span></a>
+        <button class="btn ghost" type="button" id="openForm" aria-expanded="false" aria-controls="callback" data-i18n="callback">ÊTRE RAPPELÉE</button>
       </div>
     </div>
   </div>
 
-  <section class="callback" id="callback" aria-label="Demande de rappel">
+  <section class="callback" id="callback" aria-label="Demande de rappel" data-i18n-aria-label="cbAria">
     <p class="h" id="cb-title">Nous vous rappelons</p>
     <form id="form" action="contact.php" method="post" novalidate>
-      <label for="f-prenom">Prénom<input id="f-prenom" name="prenom" autocomplete="given-name" required></label>
-      <label for="f-tel">Téléphone<input id="f-tel" name="telephone" type="tel" inputmode="tel" autocomplete="tel" required></label>
-      <label for="f-msg">Votre demande (facultatif)<textarea id="f-msg" name="message" placeholder="Ex. : une pose gel naturelle, une formation…"></textarea></label>
+      <label for="f-prenom"><span data-i18n="fName">Prénom</span><input id="f-prenom" name="prenom" autocomplete="given-name" required></label>
+      <label for="f-tel"><span data-i18n="fTel">Téléphone</span><input id="f-tel" name="telephone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+      <label for="f-msg"><span data-i18n="fMsg">Votre demande (facultatif)</span><textarea id="f-msg" name="message" data-i18n-placeholder="fPh" placeholder="Ex. : une pose gel naturelle, une formation…"></textarea></label>
       <input type="hidden" name="sujet" id="f-sujet" value="Demande de rappel (lien en bio)">
       <input type="hidden" name="rappel" value="Dès que possible">
       <label class="hp" aria-hidden="true">Ne pas remplir<input name="site" tabindex="-1" autocomplete="off"></label>
-      <label class="consent" for="f-ok"><input id="f-ok" name="consentement" type="checkbox" value="oui"><span>J'accepte d'être recontactée au sujet de ma demande. Mes données restent confidentielles.</span></label>
+      <label class="consent" for="f-ok"><input id="f-ok" name="consentement" type="checkbox" value="oui"><span data-i18n="consent">J'accepte d'être recontactée au sujet de ma demande. Mes données restent confidentielles.</span></label>
       <div class="msg" id="msg" role="status" aria-live="polite"></div>
-      <button class="btn" type="submit" id="send">ENVOYER</button>
+      <button class="btn" type="submit" id="send" data-i18n="send">ENVOYER</button>
     </form>
   </section>
 
@@ -202,10 +207,10 @@ form .btn{width:100%;margin-top:4px;min-height:46px}
     <div class="icons">
       <a href="https://www.instagram.com/institut_academie_debby/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
       <a href="https://www.facebook.com/debby.nails.3532" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8.5V6.8c0-.8.5-1 1-1h2.4V2.2L14.6 2C11.3 2 10.6 4.4 10.6 6v2.5H8v3.7h2.6V22H14v-9.8h2.9l.4-3.7z"/></svg></a>
-      <a data-site href="https://www.institut-debby.com/" target="_blank" rel="noopener" aria-label="Site web"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></a>
-      <a href="tel:+33613056669" aria-label="Téléphone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+      <a data-site href="https://www.institut-debby.com/" target="_blank" rel="noopener" aria-label="Site web" data-i18n-aria-label="siteAria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></a>
+      <a href="tel:+33613056669" aria-label="Téléphone" data-i18n-aria-label="telAria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
     </div>
-    <a class="addr" href="https://www.google.com/maps/search/?api=1&amp;query=58+Rue+Jean+Jaur%C3%A8s+94510+La+Queue-en-Brie" target="_blank" rel="noopener">58 Rue Jean Jaurès, 94510 La Queue-en-Brie<br>Lun–ven 9h30–19h · Sam 8h30–19h</a>
+    <a class="addr" href="https://www.google.com/maps/search/?api=1&amp;query=58+Rue+Jean+Jaur%C3%A8s+94510+La+Queue-en-Brie" target="_blank" rel="noopener">58 Rue Jean Jaurès, 94510 La Queue-en-Brie<br><span data-i18n="hours">Lun–ven 9h30–19h · Sam 8h30–19h</span></a>
     <p class="copy">© Institut &amp; Académie Debby</p>
   </footer>
 </main>
@@ -222,41 +227,107 @@ const tag = (sel, campaign) => document.querySelectorAll(sel).forEach(a => {
 tag('a[data-planity]', 'lien-bio-reservation');
 tag('a[data-site]', 'lien-bio-site');
 
+// Languages: French is written in the page; Portuguese comes from this table.
+// Choice order: ?lang= in the link, then the visitor's earlier choice, then the browser's languages.
+const PT = {
+  heroAlt: 'Debby, fundadora do Instituto & Academia Debby',
+  role: 'Instituto &amp; Academia · Beleza e bem-estar',
+  tag: 'A elegância revela-se em cada detalhe.<br>A sua beleza, a nossa paixão.',
+  stars: '4,8/5 · 100 avaliações Planity',
+  bookLab: 'ONLINE 24H/24', bookH: 'Fazer <span style="white-space:nowrap">marcação</span>', bookP: 'Escolha o seu tratamento e o horário.', bookBtn: 'MARCAR NA PLANITY',
+  discover: 'Descubra-nos',
+  igLab: 'AS NOSSAS CRIAÇÕES', igP: 'Novos trabalhos, antes/depois e bastidores.', igBtn: 'VER O PERFIL',
+  fbLab: 'COMUNIDADE', fbP: 'As novidades do instituto e da equipa.', fbBtn: 'SIGA-NOS',
+  siteLab: 'O INSTITUTO', siteH: 'O nosso site', siteP: 'Serviços, história e informações práticas (em francês).', siteBtn: 'VISITAR O SITE',
+  acaLab: 'FORMAÇÕES', acaH: 'A Academia', acaP: 'Aprenda prótese de unhas com a Debby.', acaBtn: 'DESCOBRIR',
+  menLab: 'ACOMPANHAMENTO', menH: 'Mentoria', menP: 'Um acompanhamento personalizado com a Debby para fazer crescer a sua atividade.', menBtn: 'SABER MAIS',
+  contact: 'Contacto',
+  qLab: 'UMA DÚVIDA?', qH: 'Fale connosco', qP: 'Conselhos, marcações, orçamentos de formação.',
+  call: 'LIGAR', callback: 'PEDIR CHAMADA', cbAria: 'Pedido de chamada',
+  cbTitle: 'Nós ligamos-lhe', menTitle: 'Mentoria: vamos falar do seu projeto',
+  fName: 'Nome', fTel: 'Telefone', fMsg: 'O seu pedido (opcional)', fPh: 'Ex.: unhas de gel naturais, uma formação…',
+  consent: 'Aceito ser contactada sobre o meu pedido. Os meus dados ficam confidenciais.',
+  send: 'ENVIAR', sending: 'A ENVIAR…',
+  errName: 'Indique o seu nome, por favor.', errTel: 'Indique um número de telefone válido, por favor.', errOk: 'Assinale a caixa para que lhe possamos ligar.',
+  ok: n => `Obrigada, ${n}! Ligamos-lhe muito em breve.`, fail: 'O envio não funcionou. Ligue-nos para o <a href="tel:+33613056669">06 13 05 66 69</a>.',
+  hours: 'Seg–sex 9h30–19h · Sáb 8h30–19h', siteAria: 'Site', telAria: 'Telefone'
+};
+const FR = {
+  cbTitle: 'Nous vous rappelons', menTitle: 'Mentorat : parlons de votre projet', sending: 'ENVOI…',
+  errName: 'Merci d’indiquer votre prénom.', errTel: 'Merci d’indiquer un numéro de téléphone valide.', errOk: 'Merci de cocher la case pour que nous puissions vous rappeler.',
+  ok: n => `Merci ${n} ! Nous vous rappelons très vite.`, fail: 'L’envoi n’a pas fonctionné. Appelez-nous au <a href="tel:+33613056669">06 13 05 66 69</a>.'
+};
+const ATTRS = ['alt', 'placeholder', 'aria-label'];
+// Keep the French written in the page, so switching back needs no second copy
+document.querySelectorAll('[data-i18n]').forEach(el => FR[el.dataset.i18n] = el.innerHTML);
+ATTRS.forEach(a => document.querySelectorAll(`[data-i18n-${a}]`).forEach(el => FR[el.getAttribute(`data-i18n-${a}`)] = el.getAttribute(a)));
+let lang = 'fr';
+const t = k => (lang === 'pt' ? PT : FR)[k];
+const pick = () => {
+  const q = new URLSearchParams(location.search).get('lang');
+  if (q === 'fr' || q === 'pt') return q;
+  try { const saved = localStorage.getItem('lang'); if (saved === 'fr' || saved === 'pt') return saved; } catch (e) {}
+  for (const l of navigator.languages || [navigator.language || '']) {
+    if (/^pt/i.test(l)) return 'pt';
+    if (/^fr/i.test(l)) return 'fr';
+  }
+  return 'fr';
+};
+const setLang = l => {
+  lang = l;
+  document.documentElement.lang = l;
+  document.querySelectorAll('[data-i18n]').forEach(el => el.innerHTML = t(el.dataset.i18n));
+  ATTRS.forEach(a => document.querySelectorAll(`[data-i18n-${a}]`).forEach(el => el.setAttribute(a, t(el.getAttribute(`data-i18n-${a}`)))));
+  document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
+  title.textContent = t(mentoring ? 'menTitle' : 'cbTitle');
+  msg.className = 'msg'; msg.innerHTML = '';
+};
+document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => {
+  try { localStorage.setItem('lang', b.dataset.lang); } catch (e) {}
+  setLang(b.dataset.lang);
+}));
+
 // Call-back form, revealed on demand
 const box = document.getElementById('callback'), opener = document.getElementById('openForm');
 const sujet = document.getElementById('f-sujet'), title = document.getElementById('cb-title');
+let mentoring = false;
+// The e-mail stays in French for Debby; a Portuguese request is marked [PT]
+const subject = base => base + (lang === 'pt' ? ' [PT]' : '');
 const reveal = () => { box.classList.add('open'); opener.setAttribute('aria-expanded', true); box.scrollIntoView({behavior: 'smooth', block: 'start'}); document.getElementById('f-prenom').focus({preventScroll: true}); };
 opener.addEventListener('click', () => {
-  sujet.value = 'Demande de rappel (lien en bio)'; title.textContent = 'Nous vous rappelons';
+  mentoring = false; title.textContent = t('cbTitle');
   if (box.classList.contains('open')) { box.classList.remove('open'); opener.setAttribute('aria-expanded', false); } else reveal();
 });
 // Mentoring card: opens the same form, tagged as a mentoring request
 document.getElementById('openMentorat').addEventListener('click', e => {
   e.preventDefault();
-  sujet.value = 'Demande de mentorat (lien en bio)'; title.textContent = 'Mentorat : parlons de votre projet';
+  mentoring = true; title.textContent = t('menTitle');
   reveal();
 });
 
 const form = document.getElementById('form'), msg = document.getElementById('msg'), send = document.getElementById('send');
 const show = (cls, html) => { msg.className = 'msg ' + cls; msg.innerHTML = html; };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+setLang(pick());
+
 form.addEventListener('submit', async e => {
   e.preventDefault();
   const f = new FormData(form);
-  if (!String(f.get('prenom')).trim()) return show('err', 'Merci d’indiquer votre prénom.'), form.prenom.focus();
-  if (String(f.get('telephone')).replace(/[^\d]/g, '').length < 9) return show('err', 'Merci d’indiquer un numéro de téléphone valide.'), form.telephone.focus();
-  if (!f.get('consentement')) return show('err', 'Merci de cocher la case pour que nous puissions vous rappeler.');
+  if (!String(f.get('prenom')).trim()) return show('err', t('errName')), form.prenom.focus();
+  if (String(f.get('telephone')).replace(/[^\d]/g, '').length < 9) return show('err', t('errTel')), form.telephone.focus();
+  if (!f.get('consentement')) return show('err', t('errOk'));
+  f.set('sujet', subject(mentoring ? 'Demande de mentorat (lien en bio)' : 'Demande de rappel (lien en bio)'));
   f.append('source', src);
-  send.disabled = true; send.textContent = 'ENVOI…';
+  send.disabled = true; send.textContent = t('sending');
   try {
     const r = await fetch(form.action, {method: 'POST', body: f, headers: {'Accept': 'application/json'}});
     const j = await r.json();
     if (!r.ok || !j.ok) throw new Error();
     form.reset();
-    show('ok', `Merci ${esc(f.get('prenom'))} ! Nous vous rappelons très vite.`);
+    show('ok', t('ok')(esc(f.get('prenom'))));
   } catch (err) {
-    show('err', 'L’envoi n’a pas fonctionné. Appelez-nous au <a href="tel:+33613056669">06 13 05 66 69</a>.');
-  } finally { send.disabled = false; send.textContent = 'ENVOYER'; }
+    show('err', t('fail'));
+  } finally { send.disabled = false; send.textContent = t('send'); }
 });
 }
 </script>

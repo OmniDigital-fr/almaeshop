@@ -43,3 +43,14 @@ Página estática (HTML + CSS + um pouco de JavaScript) e um pequeno script PHP 
   - Valor **92.113.24.1** (o IP que está ativo no DNS e serve a página)
 - O certificado SSL é emitido automaticamente depois de o DNS propagar.
 - `EXPEDITEUR` continua no domínio hostingersite: institut-debby.com não tem registo SPF nem DKIM para o Hostinger, por isso os emails enviados com esse domínio iriam para o spam.
+
+## Línguas (FR / PT)
+
+- O francês está escrito no HTML. O português está na tabela `PT` do script, no fim de `index.html`.
+- Ordem de escolha da língua:
+  1. `?lang=pt` ou `?lang=fr` no link;
+  2. a escolha feita antes pelo visitante (botões FR/PT, guardada no navegador);
+  3. a língua do navegador (pt-* → português, fr-* → francês);
+  4. por omissão, francês.
+- Link da bio só em português: `https://da.institut-debby.com/?lang=pt&utm_source=instagram`
+- Os emails do formulário chegam sempre em francês. Os pedidos feitos em português têm `[PT]` no assunto.
